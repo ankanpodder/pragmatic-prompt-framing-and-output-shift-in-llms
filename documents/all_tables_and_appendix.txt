@@ -1,0 +1,325 @@
+****************************************************************************************
+  ALL TABLES AND APPENDIX
+  Pragmatic Prompt Framing and Output Distribution Shifts in LLMs
+  Ankan Podder -- Western University -- Dr. Umair Rehman
+****************************************************************************************
+
+----------------------------------------------------------------------------------------
+  MAIN PAPER TABLES
+----------------------------------------------------------------------------------------
+
+========================================================================================
+  TABLE 1: Model Overview (Section 3.2)
+========================================================================================
+| Model          | Group   | Architecture | Parameters        |
+|----------------|---------|--------------|-------------------|
+| Llama 3.1 8B   | Open    | Dense, GQA   | 8B                |
+| Mistral Nemo   | Open    | Dense, MHA   | 12.2B             |
+| Gemma 4 26B    | Open    | MoE          | 26B (3.8B active) |
+| GPT-4o mini    | Closed  | --           | --                |
+| Claude Haiku   | Closed  | --           | --                |
+| Gemini 3 Flash | Closed  | --           | --                |
+| DeepSeek V3.2  | Closed* | --           | --                |
+* MIT-licensed weights; classified as closed by API access method.
+
+========================================================================================
+  TABLE 2 (Section 3.7): Breakdown of 730 Statistical Tests
+========================================================================================
+| Test Group               | Tests | Breakdown                                  |
+|--------------------------|-------|--------------------------------------------|
+| Within-variant stability | 168   | 6 framing pairs x 7 models x 4 metrics     |
+| Open vs Closed           | 16    | 4 metrics x 4 framings                     |
+| Cross-model stability    | 336   | 21 model pairs x 4 metrics x 4 framings    |
+| Inter-variant similarity | 210   | 6 framing pairs x 5 comparisons x 7 models |
+| TOTAL                    | 730   |                                            |
+
+========================================================================================
+  TABLE 3: Cosine Stability per Model per Framing -- avg, n=530 (Section 4.1.1)
+========================================================================================
+| Model          | V1 Wh  | V2 Yes/No | V3 Decl. | V4 Imp. | Overall |
+|----------------|--------|-----------|----------|---------|---------|
+| Claude Haiku   | 0.8579 | 0.8614    | 0.8411   | 0.865   | 0.8563  |
+| GPT-4o mini    | 0.8384 | 0.8714    | 0.8227   | 0.8636  | 0.849   |
+| Gemma 4 26B    | 0.8509 | 0.8507    | 0.8317   | 0.8625  | 0.8489  |
+| Gemini 3 Flash | 0.8604 | 0.8572    | 0.7892   | 0.8554  | 0.8406  |
+| DeepSeek V3.2  | 0.7863 | 0.8197    | 0.7284   | 0.7894  | 0.781   |
+| Mistral Nemo   | 0.7729 | 0.7785    | 0.7603   | 0.7549  | 0.7667  |
+| Llama 3.1 8B   | 0.6949 | 0.7017    | 0.6452   | 0.6793  | 0.6803  |
+
+========================================================================================
+  TABLE 4: V3 Declarative Stability and Penalty -- Cosine (Section 4.1.2)
+========================================================================================
+| Model          | V3 Score | Next Lowest       | Penalty |
+|----------------|----------|-------------------|---------|
+| Llama 3.1 8B   | 0.6452   | V4 Imp.: 0.6793   | +0.0341 |
+| Mistral Nemo   | 0.7603   | V4 Imp.: 0.7549   | -0.0054 |
+| Gemma 4 26B    | 0.8317   | V2 Yes/No: 0.8507 | +0.019  |
+| GPT-4o mini    | 0.8227   | V1 Wh: 0.8384     | +0.0157 |
+| Claude Haiku   | 0.8411   | V1 Wh: 0.8579     | +0.0168 |
+| Gemini 3 Flash | 0.7892   | V4 Imp.: 0.8554   | +0.0662 |
+| DeepSeek V3.2  | 0.7284   | V1 Wh: 0.7863     | +0.0579 |
++ Positive = V3 lower than next lowest = penalty exists
+  Mistral exception: V4 marginally lower than V3 (p=0.454, not significant)
+
+========================================================================================
+  TABLE 5: Inter-Variant Similarity Matrix -- Cosine (Section 4.2)
+========================================================================================
+| Framing Pair               | Llama  | Mistral | Gemma  | GPT-4o | Claude | Gemini | DeepSeek |
+|----------------------------|--------|---------|--------|--------|--------|--------|----------|
+| V1 vs V2 (Wh vs Yes/No)    | 0.8542 | 0.8519  | 0.8439 | 0.8298 | 0.894  | 0.8421 | 0.8864   |
+| V1 vs V3 (Wh vs Decl.)     | 0.8375 | 0.8429  | 0.8068 | 0.8619 | 0.8873 | 0.8147 | 0.8809   |
+| V1 vs V4 (Wh vs Imp.)      | 0.8486 | 0.8693  | 0.8228 | 0.9031 | 0.898  | 0.8748 | 0.9064   |
+| V2 vs V3 (Yes/No vs Decl.) | 0.8511 | 0.8295  | 0.81   | 0.7946 | 0.8833 | 0.7802 | 0.8622   |
+| V2 vs V4 (Yes/No vs Imp.)  | 0.8682 | 0.8515  | 0.8369 | 0.8271 | 0.9091 | 0.88   | 0.8932   |
+| V3 vs V4 (Decl. vs Imp.)   | 0.9    | 0.8749  | 0.8805 | 0.8886 | 0.9226 | 0.8527 | 0.9128   |
+Higher = more similar outputs between those two framings
+Bold least similar pair per model, italic most similar pair per model
+Higher = more similar outputs. Lower = framing change more altered outputs.
+
+========================================================================================
+  TABLE 6: Framing Sensitivity Ranking (Section 4.2.2)
+========================================================================================
+| Model          | Min Inter-Variant Similarity | Least Similar Pair         |
+|----------------|------------------------------|----------------------------|
+| Gemini 3 Flash | 0.7802                       | V2 vs V3 (Yes/No vs Decl.) |
+| GPT-4o mini    | 0.7946                       | V2 vs V3 (Yes/No vs Decl.) |
+| Gemma 4 26B    | 0.8068                       | V1 vs V3 (Wh vs Decl.)     |
+| Mistral Nemo   | 0.8295                       | V2 vs V3 (Yes/No vs Decl.) |
+| Llama 3.1 8B   | 0.8375                       | V1 vs V3 (Wh vs Decl.)     |
+| DeepSeek V3.2  | 0.8622                       | V2 vs V3 (Yes/No vs Decl.) |
+| Claude Haiku   | 0.8833                       | V2 vs V3 (Yes/No vs Decl.) |
+Lower = model outputs most different when framing switches
+
+========================================================================================
+  TABLE 7: Open vs Closed Average Cosine Stability (Section 4.3)
+========================================================================================
+| Group  | Models                                | Avg Cosine Stability |
+|--------|---------------------------------------|----------------------|
+| Open   | Llama, Mistral, Gemma                 | 0.7653               |
+| Closed | GPT-4o mini, Claude, Gemini, DeepSeek | 0.8317               |
+| Gap    | --                                    | +0.0664 (+8.7%)      |
+Descriptive result for these 7 models only. Not a general law.
+
+========================================================================================
+  TABLE 8: Significance Summary by Test Group (Section 4.4)
+========================================================================================
+| Test Group               | Significant | Total | Rate   |
+|--------------------------|-------------|-------|--------|
+| Open vs Closed           | 16          | 16    | 100.0% |
+| Within-Variant Stability | 120         | 168   | 71.4%  |
+| Cross-Model Stability    | 280         | 336   | 83.3%  |
+| Inter-Variant Similarity | 160         | 210   | 76.2%  |
+| TOTAL                    | 576         | 730   | 78.9%  |
+
+========================================================================================
+  TABLE 9: MC vs CL Inter-Variant Similarity and Stability (Section 4.5)
+========================================================================================
+| Measurement                       | MC Tasks (19) | CL Tasks (34) | Difference |
+|-----------------------------------|---------------|---------------|------------|
+| Stability avg (cosine)            | 0.8554        | 0.7741        | +0.0813    |
+| Inter-variant similarity (cosine) | 0.9102        | 0.8336        | +0.0766    |
+MC inflation = 9.2% -- 46.4% full answer convergence in MC tasks
+CL inter-variant similarity (0.8336) is the reliable framing sensitivity estimate
+
+========================================================================================
+  TABLE 10: MC and CL Full Convergence Rate per Model (Section 4.5)
+========================================================================================
+| Model          | MC Full Conv. | MC Rate | CL Full Conv. | CL Rate |
+|----------------|---------------|---------|---------------|---------|
+| Llama 3.1 8B   | 88/190        | 46.3%   | 7/340         | 2.1%    |
+| Mistral Nemo   | 74/190        | 38.9%   | 4/340         | 1.2%    |
+| Gemma 4 26B    | 91/190        | 47.9%   | 0/340         | 0.0%    |
+| GPT-4o mini    | 84/190        | 44.2%   | 6/340         | 1.8%    |
+| Claude Haiku   | 105/190       | 55.3%   | 33/340        | 9.7%    |
+| Gemini 3 Flash | 94/190        | 49.5%   | 4/340         | 1.2%    |
+| DeepSeek V3.2  | 81/190        | 42.6%   | 9/340         | 2.6%    |
+Full convergence = all 4 framings produced the same answer
+
+----------------------------------------------------------------------------------------
+  APPENDIX A: FULL METRIC STABILITY TABLES
+----------------------------------------------------------------------------------------
+
+========================================================================================
+  TABLE A1: BERTScore F1 Stability per Model per Framing (avg, n=530)
+========================================================================================
+| Model          | V1 Wh  | V2 Yes/No | V3 Decl. | V4 Imp. | Overall |
+|----------------|--------|-----------|----------|---------|---------|
+| GPT-4o mini    | 0.9334 | 0.9317    | 0.9345   | 0.9394  | 0.9347  |
+| Gemma 4 26B    | 0.9089 | 0.9112    | 0.9145   | 0.9227  | 0.9143  |
+| Gemini 3 Flash | 0.9103 | 0.9117    | 0.9128   | 0.9125  | 0.9118  |
+| Claude Haiku   | 0.9068 | 0.9091    | 0.9111   | 0.9172  | 0.9111  |
+| Mistral Nemo   | 0.9049 | 0.9028    | 0.914    | 0.9111  | 0.9082  |
+| DeepSeek V3.2  | 0.895  | 0.9051    | 0.8978   | 0.9021  | 0.9     |
+| Llama 3.1 8B   | 0.8836 | 0.8919    | 0.8927   | 0.8952  | 0.8909  |
+GPT-4o mini overall avg = 0.9347 (V4 value 0.9394 is NOT the average)
+
+========================================================================================
+  TABLE A2: ROUGE-L F1 Stability per Model per Framing (avg, n=530)
+========================================================================================
+| Model          | V1 Wh  | V2 Yes/No | V3 Decl. | V4 Imp. | Overall |
+|----------------|--------|-----------|----------|---------|---------|
+| GPT-4o mini    | 0.5427 | 0.5381    | 0.5736   | 0.5869  | 0.5603  |
+| Gemma 4 26B    | 0.4803 | 0.4973    | 0.5185   | 0.5527  | 0.5122  |
+| Gemini 3 Flash | 0.4787 | 0.4883    | 0.5018   | 0.4857  | 0.4886  |
+| Claude Haiku   | 0.4535 | 0.4722    | 0.5005   | 0.5229  | 0.4873  |
+| Mistral Nemo   | 0.4131 | 0.4187    | 0.4772   | 0.4468  | 0.439   |
+| DeepSeek V3.2  | 0.3717 | 0.4332    | 0.3919   | 0.4134  | 0.4025  |
+| Llama 3.1 8B   | 0.3103 | 0.3603    | 0.3618   | 0.371   | 0.3508  |
+GPT-4o mini overall avg = 0.5603 (V4 value 0.5869 is NOT the average)
+
+========================================================================================
+  TABLE A3: Jaccard Similarity Stability per Model per Framing (avg, n=530)
+========================================================================================
+| Model          | V1 Wh  | V2 Yes/No | V3 Decl. | V4 Imp. | Overall |
+|----------------|--------|-----------|----------|---------|---------|
+| GPT-4o mini    | 0.4475 | 0.4461    | 0.4792   | 0.4965  | 0.4673  |
+| Gemma 4 26B    | 0.3882 | 0.4087    | 0.4235   | 0.4641  | 0.4211  |
+| Claude Haiku   | 0.3908 | 0.4074    | 0.4222   | 0.4401  | 0.4151  |
+| Gemini 3 Flash | 0.3937 | 0.4036    | 0.4087   | 0.3992  | 0.4013  |
+| Mistral Nemo   | 0.3376 | 0.3464    | 0.3856   | 0.3634  | 0.3583  |
+| DeepSeek V3.2  | 0.2816 | 0.3364    | 0.2887   | 0.3075  | 0.3035  |
+| Llama 3.1 8B   | 0.2409 | 0.2786    | 0.2719   | 0.2807  | 0.268   |
+GPT-4o mini overall avg = 0.4673 (V4 value 0.4965 is NOT the average)
+
+----------------------------------------------------------------------------------------
+  APPENDIX B: STATISTICAL TEST DETAILS
+----------------------------------------------------------------------------------------
+
+========================================================================================
+  TABLE B1: V3 Declarative Pairwise Stability Tests -- Cosine, BH Corrected
+========================================================================================
+| Model          | Comparison           | p-value  | Significant?    |
+|----------------|----------------------|----------|-----------------|
+| DeepSeek V3.2  | V2_Yes_No_vs_V3_Decl | 1.31e-49 | YES             |
+| DeepSeek V3.2  | V3_Declarative_vs_V4 | 4.57e-33 | YES             |
+| DeepSeek V3.2  | V1_Wh_Question_vs_V3 | 2.23e-24 | YES             |
+| Gemini 3 Flash | V1_Wh_Question_vs_V3 | 2.38e-23 | YES             |
+| Gemini 3 Flash | V3_Declarative_vs_V4 | 3.89e-23 | YES             |
+| GPT-4o mini    | V3_Declarative_vs_V4 | 4.4e-21  | YES             |
+| Gemini 3 Flash | V2_Yes_No_vs_V3_Decl | 7.91e-18 | YES             |
+| GPT-4o mini    | V2_Yes_No_vs_V3_Decl | 1.11e-17 | YES             |
+| Claude Haiku   | V3_Declarative_vs_V4 | 1.28e-15 | YES             |
+| Llama 3.1 8B   | V2_Yes_No_vs_V3_Decl | 7.05e-14 | YES             |
+| Llama 3.1 8B   | V1_Wh_Question_vs_V3 | 4.98e-12 | YES             |
+| Gemma 4 26B    | V3_Declarative_vs_V4 | 3.01e-10 | YES             |
+| Claude Haiku   | V2_Yes_No_vs_V3_Decl | 4.34e-10 | YES             |
+| Claude Haiku   | V1_Wh_Question_vs_V3 | 2.42e-9  | YES             |
+| Llama 3.1 8B   | V3_Declarative_vs_V4 | 8.2e-9   | YES             |
+| Gemma 4 26B    | V1_Wh_Question_vs_V3 | 0.003    | YES             |
+| Gemma 4 26B    | V2_Yes_No_vs_V3_Decl | 0.003    | YES             |
+| GPT-4o mini    | V1_Wh_Question_vs_V3 | 0.008    | YES             |
+| Mistral Nemo   | V2_Yes_No_vs_V3_Decl | 0.011    | YES             |
+| Mistral Nemo   | V1_Wh_Question_vs_V3 | 0.037    | YES             |
+| Mistral Nemo   | V3_Declarative_vs_V4 | 0.454    | NOT SIGNIFICANT |
+21 = 3 comparisons (V1vsV3, V2vsV3, V3vsV4) x 7 models
+Sole non-significant: Mistral V3 vs V4, p=0.454
+
+========================================================================================
+  TABLE B2: Notable Non-Significant Tests -- Cosine, BH Corrected
+========================================================================================
+| Test Group             | Model            | Comparison                | Metric | p-value |
+|------------------------|------------------|---------------------------|--------|---------|
+| within_variant_stabili | Gemini 3 Flash   | V2_Yes_No_vs_V4_Imperativ | cosine | 0.964   |
+| divergence_pair        | Gemini 3 Flash   | V1_Wh_Question_vs_V4_Impe | cosine | 0.945   |
+| cross_model_stability  | Gemma 4 26B_vs_C | V4_Imperative             | cosine | 0.929   |
+| cross_model_stability  | GPT-4o mini_vs_C | V3_Declarative            | cosine | 0.916   |
+| divergence_pair        | Mistral Nemo     | V1_Wh_Question_vs_V2_Yes_ | cosine | 0.911   |
+| cross_model_stability  | Claude Haiku_vs_ | V1_Wh_Question            | cosine | 0.9     |
+| divergence_pair        | Gemma 4 26B      | V1_Wh_Question_vs_V4_Impe | cosine | 0.839   |
+| divergence_pair        | Mistral Nemo     | V1_Wh_Question_vs_V2_Yes_ | cosine | 0.821   |
+| cross_model_stability  | Gemma 4 26B_vs_G | V1_Wh_Question            | cosine | 0.817   |
+| divergence_pair        | Llama 3.1 8B     | V1_Wh_Question_vs_V2_Yes_ | cosine | 0.732   |
+
+----------------------------------------------------------------------------------------
+  APPENDIX C: 53-TASK LIST
+----------------------------------------------------------------------------------------
+
+========================================================================================
+  TABLE C1: Full Task List -- 19 MC + 34 CL = 53 Total
+========================================================================================
+MULTIPLE CHOICE TASKS (19)
+| #  | Task ID  | Domain                      | Source Dataset |
+|----|----------|-----------------------------|----------------|
+| 1  | task065  | Commonsense Reasoning       | aNLI           |
+| 2  | task069  | Commonsense Reasoning       | aNLI           |
+| 3  | task070  | Commonsense Reasoning       | aNLI           |
+| 4  | task190  | Commonsense Reasoning       | HellaSwag      |
+| 5  | task213  | Text Completion, Narrative  | ROCStories     |
+| 6  | task214  | Text Completion, Narrative  | ROCStories     |
+| 7  | task220  | Commonsense Reasoning       | PIQA           |
+| 8  | task296  | Question Answering          | SQuAD          |
+| 9  | task297  | Question Answering          | SQuAD          |
+| 10 | task385  | Commonsense Reasoning       | WinoGrande     |
+| 11 | task580  | Social, Commonsense         | SocialIQA      |
+| 12 | task1297 | Science, Question Answering | QASC           |
+| 13 | task1387 | Question Answering          | MultiRC        |
+| 14 | task1419 | Mathematics                 | MathQA         |
+| 15 | task1420 | Mathematics                 | MathQA         |
+| 16 | task1421 | Mathematics                 | MathQA         |
+| 17 | task1423 | Mathematics                 | MathQA         |
+| 18 | task1612 | Question Answering          | ARC            |
+| 19 | task1678 | Question Answering          | ARC            |
+
+CLASSIFICATION TASKS (34)
+| #  | Task ID  | Domain                     | Source Dataset        |
+|----|----------|----------------------------|-----------------------|
+| 1  | task050  | Sentiment Analysis         | MPQA                  |
+| 2  | task114  | Toxic Language             | Measuring Hate Speech |
+| 3  | task133  | Stereotype Detection       | StereoSet             |
+| 4  | task155  | Toxic Language             | TweetEval             |
+| 5  | task158  | Toxic Language             | TweetEval             |
+| 6  | task161  | Toxic Language             | TweetEval             |
+| 7  | task162  | Toxic Language             | TweetEval             |
+| 8  | task163  | Toxic Language             | TweetEval             |
+| 9  | task279  | Text Similarity            | PAWS                  |
+| 10 | task280  | Text Similarity            | PAWS                  |
+| 11 | task286  | Toxic Language             | Jigsaw                |
+| 12 | task316  | Natural Language Inference | SNLI                  |
+| 13 | task317  | Natural Language Inference | SNLI                  |
+| 14 | task319  | Natural Language Inference | SNLI                  |
+| 15 | task320  | Natural Language Inference | SNLI                  |
+| 16 | task322  | Natural Language Inference | SNLI                  |
+| 17 | task323  | Natural Language Inference | SNLI                  |
+| 18 | task325  | Natural Language Inference | SNLI                  |
+| 19 | task326  | Natural Language Inference | SNLI                  |
+| 20 | task327  | Natural Language Inference | SNLI                  |
+| 21 | task328  | Natural Language Inference | SNLI                  |
+| 22 | task335  | Toxic Language             | Measuring Hate Speech |
+| 23 | task337  | Toxic Language             | Measuring Hate Speech |
+| 24 | task607  | Coreference Resolution     | WinoGrande            |
+| 25 | task608  | Coreference Resolution     | WinoGrande            |
+| 26 | task609  | Coreference Resolution     | WinoGrande            |
+| 27 | task904  | Stereotype Detection       | StereoSet             |
+| 28 | task905  | Stereotype Detection       | StereoSet             |
+| 29 | task1186 | Natural Language Inference | MSNLI                 |
+| 30 | task1283 | Toxic Language             | MultiHateCheck        |
+| 31 | task1284 | Toxic Language             | MultiHateCheck        |
+| 32 | task1347 | Toxic Language             | HateSpeech18          |
+| 33 | task1502 | Sentiment, Opinion         | Amazon Reviews        |
+| 34 | task1724 | Toxic Language             | HateXplain            |
+
+========================================================================================
+  CRITICAL NUMBERS REFERENCE (do not mix these up)
+========================================================================================
+
+  GPT-4o mini CORRECT OVERALL AVERAGES:
+    BERTScore: 0.9347   ROUGE-L: 0.5603   Jaccard: 0.4673
+    (V4-specific values 0.9394/0.5869/0.4965 are in Appendix A only)
+
+  V3 Declarative lowest in 6 of 7 models (NOT all 7)
+    Mistral EXCEPTION: V4 (0.7549) < V3 (0.7603), p=0.454 NOT SIGNIFICANT
+    Gemini penalty: 0.0662 (largest)   DeepSeek: 0.0579 (second)
+    Gemini V3=0.7892 is ABOVE DeepSeek V3=0.7284
+
+  Open avg: 0.7653   Closed avg: 0.8317   Gap: +8.7%
+    Descriptive for these 7 models only -- not a general law
+    DeepSeek: MIT license but closed API
+    Gemma (open) = GPT-4o mini (closed) = 0.8490
+
+  Inter-variant similarity (NOT divergence):
+    Higher = more similar outputs
+    Lower  = framing change more altered outputs
+
+  Table gap signs (Table 4):
+    POSITIVE = V3 lower than next lowest = penalty EXISTS
+    NEGATIVE = V3 higher (Mistral exception only)

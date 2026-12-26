@@ -1,0 +1,790 @@
+model,task_id,instance_idx,gold_answer,V1_letter,V2_letter,V3_letter,V4_letter,V1_correct,V2_correct,V3_correct,V4_correct,passage
+llama-3.1-8b-instruct,task065,0,o,a,c,a,?,NO,NO,NO,NO,"Sentence 1: Nancy loved the swings. 
+ Sentence 3: Nancy rode the swings next to her friends as well 
+ Sentence 4:  One day, Nancy fell off the swings 
+ Sentence 5:  She was hurt and never rode the swings again 
+ Option 1: Since she was as child she was always on the slide. 
+ Option 2: Since she was "
+llama-3.1-8b-instruct,task065,1,o,b,a,a,a,NO,NO,NO,NO,"Sentence 1: Kip lost his job at the factory. 
+ Sentence 3: During boot camp, Ace had a hard time 
+ Sentence 4:  He blamed Kip for his decision and they fought bitterly 
+ Sentence 5:  The both stuck it out and eventually became officers 
+ Option 1: He talked his friend Ace into joining the army with "
+llama-3.1-8b-instruct,task065,2,o,b,b,a,?,NO,NO,NO,NO,"Sentence 1: Gary recently bought a new baby car seat. 
+ Sentence 3: After hours of trying, Gary finally got it installed 
+ Sentence 4:  However, Gary's wife informed him he had it in the wrong way 
+ Sentence 5:  Gary was frustrated that he put in the car seat incorrectly 
+ Option 1: However, Gary ha"
+llama-3.1-8b-instruct,task065,3,o,a,b,a,f,NO,NO,NO,NO,"Sentence 1: Max awoke one night to the smell of smoke. 
+ Sentence 3: He ran through his house, waking everyone and getting them to safety 
+ Sentence 4:  The fire department was called, and they arrived promptly 
+ Sentence 5:  The firemen put out the fire, and no one was harmed 
+ Option 1: He gathere"
+llama-3.1-8b-instruct,task065,4,o,a,c,a,b,NO,NO,NO,NO,"Sentence 1: Johnny was excited to go the the flea market with his mom. 
+ Sentence 3: He finally asked his mother when they were going to see the fleas 
+ Sentence 4:  She laughed, telling him there weren't actually fleas at flea markets 
+ Sentence 5:  He was extremely disappointed 
+ Option 1: It rain"
+llama-3.1-8b-instruct,task065,5,o,a,a,f,?,NO,NO,NO,NO,"Sentence 1: Phillip was in medical school listening to a lecture. 
+ Sentence 3: He awoke in an operating room on the table 
+ Sentence 4:  In panic, he jumped up thinking he was being operated on 
+ Sentence 5:  His fellow students laughed and explained it was just a prank 
+ Option 1: He started looki"
+llama-3.1-8b-instruct,task065,6,o,d,c,a,?,NO,NO,NO,NO,"Sentence 1: A writer wrote a book that he said was best read while drinking gin. 
+ Sentence 3: A lot of people liked it and took home a copy of their own 
+ Sentence 4:  John read this way every day until he finished the book 
+ Sentence 5:  Now he has two addictions but he doesn't feel guilty 
+ Optio"
+llama-3.1-8b-instruct,task065,8,o,a,c,h,?,NO,NO,NO,NO,"Sentence 1: One morning, Stuart's car wouldn't start. 
+ Sentence 3: A new engine would be very costly, so Stuart decided to buy a new car 
+ Sentence 4:  He shopped around and found a good deal on a hybrid car 
+ Sentence 5:  Once he got his new car, Stuart was very happy and relieved 
+ Option 1: He h"
+llama-3.1-8b-instruct,task069,0,1,a,c,a,a,NO,NO,NO,NO,"Beginning: One night, I woke up and couldn't get back to sleep. Middle 1: I ended up moving to the couch to watch TV. Middle 2: I ended up moving to the bed to watch TV. Ending: Finally, I fell asleep on the couch."
+llama-3.1-8b-instruct,task069,2,1,c,a,b,a,NO,NO,NO,NO,Beginning: I made mashed potatoes. Middle 1: I didn't have a masher and used my hands. Middle 2: I didn't have a masher and used my spoon. Ending: My hands smelled for hours so I learned to use a tool next time.
+llama-3.1-8b-instruct,task069,5,1,a,c,a,f,NO,NO,NO,NO,"Beginning: Jimmy and his friends were playing baseball in the backyard. Middle 1: Jimmy hit a foul ball and it went through his living room window, so he told his mom. Middle 2: Jimmy hit a foul ball and it went into the pool, so he told his mom. Ending: She told Jimmy not to worry about it, and gav"
+llama-3.1-8b-instruct,task069,6,2,a,a,f,a,NO,NO,NO,NO,Beginning: Linda lived in Baltimore during the riots. Middle 1: Linda helped some people who were being given hugs. Middle 2: Linda helped some people who were being attacked. Ending: They lifted her above their shoulders and chanted her name.
+llama-3.1-8b-instruct,task069,9,2,c,a,a,a,NO,NO,NO,NO,"Beginning: We were on vacation one year when I was younger. Middle 1: We had sad memories on vacation. Middle 2: We had incredible memories on vacation. Ending: Everyone, including the lifeguard were laughing."
+llama-3.1-8b-instruct,task070,0,2,a,e,a,e,NO,NO,NO,NO,Beginning: Eli and his friends were watching an action movie. Middle 1: Eli never like these types of movies. Middle 2: Eli always loved those types of movies. Ending: He decided to go watch a love movie by himself.
+llama-3.1-8b-instruct,task070,2,2,a,a,b,a,NO,NO,NO,NO,Beginning: Bill rode bulls for a living. Middle 1: Bill was the best bull rider in the world. Middle 2: Bill was the best Bill rider in the world. Ending: Now Bill's name is attached in the Bull Riding Hall of Fame.
+llama-3.1-8b-instruct,task070,3,1,c,b,a,a,NO,NO,NO,NO,"Beginning: Alex was selling his lemonade left and right, fist over fist. Middle 1: Lemon water got in the lemonade while Alex cleaned. Middle 2: Lemon pledge got in the lemonade while Alex clean. Ending: Alex wondered if something in the lemon pledge might be somehow toxic."
+llama-3.1-8b-instruct,task070,6,1,c,a,a,a,NO,NO,NO,NO,Beginning: Amy and her friends were almost busted out after curfew. Middle 1: Amy ran to her friend's home to get into trouble. Middle 2: Amy and friends ran home to not get into trouble. Ending: But finally they were at her house and they could stop running.
+llama-3.1-8b-instruct,task070,8,2,c,a,a,a,NO,NO,NO,NO,Beginning: Tom walked into his classroom one morning and saw a new tank. Middle 1: Tom bought a goldfish. Middle 2: Tom bought a cat. Ending: The students chose the name Henry.
+llama-3.1-8b-instruct,task190,0,c,c,a,a,b,YES,NO,NO,NO,"Sentence 1: In a public area, a young girl in a pink dress sits next to an older woman who works a primitive device to make brown thread. Sentence 2: The young girl is completely alone."
+llama-3.1-8b-instruct,task190,2,n,c,c,a,a,NO,NO,NO,NO,Sentence 1: A person kayaking down a river in white water rapids. Sentence 2: A person is in a yellow kayak.
+llama-3.1-8b-instruct,task190,3,n,a,b,a,a,NO,NO,NO,NO,Sentence 1: This is a man climbing a tower at a sporting event. Sentence 2: The tower is wiggling in the breeze
+llama-3.1-8b-instruct,task190,5,c,c,b,g,a,YES,NO,NO,NO,Sentence 1: Group of people strolling down the street. Sentence 2: Group of people are outside
+llama-3.1-8b-instruct,task190,7,c,c,a,a,a,YES,NO,NO,NO,Sentence 1: A man fishing in water with great waves. Sentence 2: A man is fishing with great waves.
+llama-3.1-8b-instruct,task213,0,a,a,c,a,a,YES,NO,YES,YES,Title: The Football Reversal. Sentence 1: Joe and Teresa were at the bar watching their team play football. Sentence 2: Their team played terribly the entire first half of the game. Sentence 3: Joe and Teresa were sad and considered calling it a night. Sentence 4: Their team completely rocked the se
+llama-3.1-8b-instruct,task213,3,b,a,c,b,b,NO,NO,YES,YES,Title: The Fish. Sentence 1: Landon loved being outside. Sentence 2: He would put his fishing pole in the water and wait for a bite. Sentence 3: He caught a huge bluegill and struggled to pull it out of the water. Sentence 4: He took it home and fried it up. Choices: a. Tina was thrilled to finally 
+llama-3.1-8b-instruct,task213,4,b,a,b,b,b,NO,YES,YES,YES,"Title: Laura's Competition. Sentence 1: Laura entered a walking competition. Sentence 2: She had to walk fifteen miles every week, but it was worth it! Sentence 3: On the last day of the week Laura had to walk 10 miles. Sentence 4: She procrastinated so much but finally walked that 10 miles. Choices"
+llama-3.1-8b-instruct,task213,8,b,a,b,c,b,NO,YES,NO,YES,"Title: Stage Shuffle. Sentence 1: Ellen worked in the theater as a stagehand. Sentence 2: She was responsible for moving props around between scenes. Sentence 3: One time, Ellen tripped and fell onto the scene after setting it up. Sentence 4: To act natural, Ellen shouted out a joke in line with the"
+llama-3.1-8b-instruct,task214,0,a,b,c,b,b,NO,NO,NO,NO,Title: The Common Cold. Sentence 1: Jeff was usually a very healthy man. Sentence 2: He caught a cold one day from his neighbor. Sentence 3: Jeff wasn't  used to feeling so ill so he had a bad time. Sentence 4: His neighbor suggested hot lemon tea to soothe his cold. Choices: a. The student began do
+llama-3.1-8b-instruct,task214,3,a,a,b,b,c,YES,NO,NO,NO,Title: visit. Sentence 1: My friend came here yesterday to visit me. Sentence 2: I waited her at the bus station because it's her first time. Sentence 3: I almost waited for her for three hours. Sentence 4: Because of waiting that long i got hungry so i decided to eat first. Choices: a. Three days l
+llama-3.1-8b-instruct,task214,5,b,a,c,a,a,NO,NO,NO,NO,Title: State Champs. Sentence 1: Our girls won the cross country state championship. Sentence 2: Their goal was just to get to the state meet. Sentence 3: The team trained hard every morning. Sentence 4: I watched the team grow close together. Choices: a. It started when my friend told me she was go
+llama-3.1-8b-instruct,task214,8,b,c,c,a,a,NO,NO,NO,NO,"Title: Running Late. Sentence 1: Mark woke up feeling very rested. Sentence 2: After stretching, he looked at his clock and saw he was late for work! Sentence 3: He quickly changed into his work clothes and ran out the door. Sentence 4: He drove very fast to make up for lost time. Choices: a. When h"
+llama-3.1-8b-instruct,task220,1,b,b,a,b,b,YES,NO,YES,YES,Sentence 1: There was a putt putt course. Sentence 2: On the last hole your ball went down a tube. Sentence 3: The tube took the ball inside. Sentence 4: You hit the ball to the top of the hill. Sentence 5: If it disappeared it was a hole in one. Choices: a. Big Brother. b. Putt Putt.
+llama-3.1-8b-instruct,task220,2,b,b,a,b,b,YES,NO,YES,YES,Sentence 1: Barb was a retail store manager and made a lot of money. Sentence 2: She was offered a job at another company with more money. Sentence 3: She accepted the job then slacked off at her current job. Sentence 4: Barb was fired and offered a nice separation package. Sentence 5: Now Barb has 
+llama-3.1-8b-instruct,task220,6,b,b,c,b,b,YES,NO,YES,YES,Sentence 1: Jane was coaching a soccer team. Sentence 2: She was teaching them lots of plays. Sentence 3: The team played their first game very well. Sentence 4: They won by a point. Sentence 5: Jane was so proud of her team! Choices: a. Saturday Football. b. The Coach.
+llama-3.1-8b-instruct,task296,8,b,a,b,b,b,NO,YES,YES,YES,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+llama-3.1-8b-instruct,task297,8,a,a,a,b,a,YES,YES,NO,YES,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+llama-3.1-8b-instruct,task385,7,b,b,a,b,b,YES,NO,YES,YES,"Context: Taylor threw the wrapper away after they had a snack. 
+ Question: How would you describe Taylor? 
+ Options: (A) As someone who keeps things clean (B) ecologically friendly (C) As someone who asked for a snack"
+llama-3.1-8b-instruct,task385,8,b,c,a,a,a,NO,NO,NO,NO,"Context: Skylar went to the ball and had a great time with her date there. 
+ Question: What does Skylar need to do before this? 
+ Options: (A) know about the ball (B) ask their date to drive them home (C) go home with their date"
+llama-3.1-8b-instruct,task385,9,a,f,c,c,c,NO,NO,NO,NO,"Context: Riley decided to call Kai tomorrow instead so that Kai could get a good night's sleep. 
+ Question: What will Kai want to do next? 
+ Options: (A) stay up all night (B) go to Riley's house (C) thank Riley"
+llama-3.1-8b-instruct,task580,2,c,b,b,b,c,NO,NO,NO,YES,"Context: Aubrey opened projects in the form of a puppy rescue. 
+ Question: What does Aubrey need to do before this? 
+ Options: (A) bring in a bunch of cats (B) collect some kennels (C) have a huge home with lots of carpet"
+llama-3.1-8b-instruct,task580,7,a,b,a,b,b,NO,YES,NO,NO,"Context: Taylor threw the wrapper away after they had a snack. 
+ Question: How would you describe Taylor? 
+ Options: (A) As someone who keeps things clean (B) ecologically friendly (C) As someone who asked for a snack"
+llama-3.1-8b-instruct,task580,8,a,c,a,c,c,NO,YES,NO,NO,"Context: Skylar went to the ball and had a great time with her date there. 
+ Question: What does Skylar need to do before this? 
+ Options: (A) know about the ball (B) ask their date to drive them home (C) go home with their date"
+llama-3.1-8b-instruct,task1387,0,n,c,a,d,b,NO,NO,NO,NO,"Premise: With the exception of a limitation which illustrates the distinction between forever on the one hand and a definite number on the other, is there any limitation in the clause? Does the promotion, does the preambular recitation of promotion as such place a limit on it? <sep> Hypothesis: limi"
+llama-3.1-8b-instruct,task1387,1,e,c,a,a,?,NO,NO,NO,NO,"Premise: The guiding principles contained in the legislation are designed to ensure that the mediator-arbitrator recognizes the directions which have been provided to the employer by the Government of Canada in terms of financial performance and service standards, while at the same time balancing th"
+llama-3.1-8b-instruct,task1387,5,c,c,a,b,a,YES,NO,NO,NO,"Premise: Second, the aim of the initiative is to expand the category of offences for which a young offender may be brought before a regular court, which will include, in addition to murder, attempted murder, manslaughter and violent sexual assault, the reiteration of the facts of the crime and will "
+llama-3.1-8b-instruct,task1419,1,c,c,a,?,e,YES,NO,NO,NO,"Problem: a company recently conducted a survey and found that 30,000 of its customers live in rural areas . if the number of customers who live in urban areas is 130 percent greater than the number of customers who live in rural areas , how many customers live in urban areas ? 
+Options: a ) 65,000 ,"
+llama-3.1-8b-instruct,task1419,2,b,c,b,b,b,NO,YES,YES,YES,"Problem: a man can row downstream at the rate of 10 km / hr and upstream at 4 km / hr . find man ' s rate in still water and the rate of current ? 
+Options: a ) 9,6 , b ) 7,3 , c ) 9,3 , d ) 6,6 , e ) none of these"
+llama-3.1-8b-instruct,task1419,3,c,c,c,c,b,YES,YES,YES,NO,"Problem: mike needs 30 % to pass . if he scored 212 marks and falls short by 13 marks , what was the maximum marks he could have got ? 
+Options: a ) 343 , b ) 377 , c ) 750 , d ) 367 , e ) 232"
+llama-3.1-8b-instruct,task1419,4,d,d,d,d,c,YES,YES,YES,NO,"Problem: in an election , candidate a got 65 % of the total valid votes . if 15 % of the total votes were declared invalid and the total numbers of votes is 560000 , find the number of valid vote polled in favor of candidate ? 
+Options: a ) 355600 , b ) 355800 , c ) 356500 , d ) 309400 , e ) 357000"
+llama-3.1-8b-instruct,task1419,5,d,d,a,a,d,YES,NO,NO,YES,"Problem: a shopkeeper forced to sell at cost price , uses a 700 grams weight for a kilogram . what is his gain percent ? 
+Options: a ) 10 % , b ) 9 % , c ) 11.11 % , d ) 42.85 % , e ) none of these"
+llama-3.1-8b-instruct,task1419,6,b,b,a,b,b,YES,NO,YES,YES,"Problem: in an election between two candidates , the first candidate got 60 % of the votes and the second candidate got 240 votes . what was the total number of votes ? 
+Options: a ) 400 , b ) 600 , c ) 800 , d ) 1000 , e ) 1200"
+llama-3.1-8b-instruct,task1419,7,b,?,b,?,c,NO,YES,NO,NO,"Problem: if the cost price of 35 chocolates is equal to the selling price of 21 chocolates , the gain percent is : 
+Options: a ) 66.55 % , b ) 66.66 % , c ) 66 % , d ) 55 % , e ) 66.33 %"
+llama-3.1-8b-instruct,task1419,8,b,b,b,b,e,YES,YES,YES,NO,"Problem: if a speaks the truth 20 % of the times , b speaks the truth 80 % of the times . what is the probability that at least one will tell the truth 
+Options: a ) 0.82 , b ) 0.84 , c ) 1.5 , d ) 1.2 , e ) 1.4"
+llama-3.1-8b-instruct,task1419,9,a,?,c,a,a,NO,NO,YES,YES,"Problem: a reduction of 22 % in the price of salt enables a lady to obtain 10 kgs more for rs . 100 , find the original price per kg ? 
+Options: a ) s . 2.82 , b ) s . 2.4 , c ) s . 2.5 , d ) s . 2.2 , e ) s . 2.1"
+llama-3.1-8b-instruct,task1420,0,d,a,e,d,e,NO,NO,YES,NO,"Problem: working alone , printers x , y , and z can do a certain printing job , consisting of a large number of pages , in 16 , 12 , and 8 hours , respectively . what is the ratio of the time it takes printer x to do the job , working alone at its rate , to the time it takes printers y and z to do t"
+llama-3.1-8b-instruct,task1420,1,a,c,a,b,a,NO,YES,NO,YES,"Problem: for any integer p , * p is equal to the product of all the integers between 1 and p , inclusive . how many prime numbers are there between * 8 + 3 and * 8 + 8 , inclusive ? 
+Options: a ) none , b ) one , c ) two , d ) three , e ) four"
+llama-3.1-8b-instruct,task1420,2,d,b,c,c,b,NO,NO,NO,NO,"Problem: if there is an equal probability of a child being born a boy or a girl , what is the probability that a couple who have 3 children have two children of the same sex and one of the opposite sex ? 
+Options: a ) 1 / 3 , b ) 2 / 3 , c ) 1 / 4 , d ) 3 / 4 , e ) 3 / 5"
+llama-3.1-8b-instruct,task1420,3,b,c,b,b,b,NO,YES,YES,YES,"Problem: the mean of 50 observations was 36 . it was found later that an observation 30 was wrongly taken as 23 . the corrected new mean is : 
+Options: a ) 36.02 , b ) 36.14 , c ) 36.12 , d ) 36.11 , e ) 36.8"
+llama-3.1-8b-instruct,task1420,4,a,e,b,a,e,NO,NO,YES,NO,"Problem: what is the smallest positive integer k such that the product of 2205 x k is a perfect square ? 
+Options: a ) 5 , b ) 9 , c ) 15 , d ) 25 , e ) 63"
+llama-3.1-8b-instruct,task1420,6,d,a,d,a,e,NO,YES,NO,NO,"Problem: if x is a sum of all even integers on the interval 13 . . . 63 and y is their number , what is the gcd ( x , y ) ? 
+Options: a ) 1 , b ) 13 , c ) 26 , d ) 25 , e ) 1014"
+llama-3.1-8b-instruct,task1420,7,a,?,b,b,d,NO,NO,NO,NO,"Problem: the average weight of 29 students is 28 kg . by the admission of a new student , the average weight is reduced to 27.8 kg . the weight of the new student is 
+Options: a ) 22 kg , b ) 21.6 kg , c ) 22.4 kg , d ) 21 kg , e ) 23 kg"
+llama-3.1-8b-instruct,task1420,9,b,?,b,c,b,NO,YES,NO,YES,"Problem: the average of 6 numbers is 3.9 . the average of two of them is 3.4 , while the average of the other two is 3.85 . what is the average of the remaining two numbers ? 
+Options: a ) 4.7 , b ) 4.45 , c ) 4.2 , d ) 4.1 , e ) 4.9"
+llama-3.1-8b-instruct,task1421,0,c,a,a,e,?,NO,NO,NO,NO,"Problem: 100 people are attending a newspaper conference . 45 of them are writers and more than 36 are editors . of the people at the conference , x are both writers and editors and 2 x are neither . what is the largest possible number of people who are both writers and editors ? 
+Options: a ) 26 , "
+llama-3.1-8b-instruct,task1421,1,b,b,a,b,a,YES,NO,YES,NO,"Problem: what is the characteristic of the logarithm of 0.0000134 ? 
+Options: a ) 5 , b ) - 5 , c ) 6 , d ) - 6 , e ) 7"
+llama-3.1-8b-instruct,task1421,2,c,b,c,c,a,NO,YES,YES,NO,"Problem: the marks obtained by vijay and amith are in the ratio 6 : 5 and those obtained by amith and abhishek in the ratio of 3 : 2 . the marks obtained by vijay and abhishek are in the ratio of ? 
+Options: a ) 1 : 5 , b ) 4 : 5 , c ) 9 : 5 , d ) 9 : 8 , e ) 9 : 7"
+llama-3.1-8b-instruct,task1421,3,d,c,a,d,d,NO,NO,YES,YES,"Problem: in a graduating class of 232 students , 144 took geometry and 119 took biology . what is the difference between the greatest possible number t and the smallest possible number of students that could have taken both geometry and biology ? 
+Options: a ) 144 , b ) 119 , c ) 113 , d ) 88 , e ) "
+llama-3.1-8b-instruct,task1421,5,d,f,a,a,d,NO,NO,NO,YES,"Problem: the ratio of 2 numbers is 4 : 6 and their h . c . f . is 8 . their l . c . m . is ? 
+Options: a ) 20 , b ) 24 , c ) 52 , d ) 96 , e ) 60"
+llama-3.1-8b-instruct,task1421,6,c,c,a,f,?,YES,NO,NO,NO,"Problem: three numbers are in the ratio 3 : 4 : 5 and their l . c . m . is 240 . their h . c . f is ? 
+Options: a ) 2 , b ) 3 , c ) 4 , d ) 5 , e ) 6"
+llama-3.1-8b-instruct,task1421,7,e,b,b,?,a,NO,NO,NO,NO,"Problem: a 30 kg metal bar made of alloy of tin and silver lost 3 kg of its weight in the water . 10 kg of tin loses 1.375 kg in the water ; 5 kg of silver loses 0.375 kg . what is the ratio of tin to silver in the bar ? 
+Options: a ) 1 / 4 , b ) 2 / 5 , c ) 1 / 2 , d ) 3 / 5 , e ) 2 / 3"
+llama-3.1-8b-instruct,task1421,9,a,f,?,?,d,NO,NO,NO,NO,"Problem: how many positive factors do 120 and 96 have in common ? 
+Options: a ) 8 , b ) 12 , c ) 16 , d ) 18 , e ) 24"
+llama-3.1-8b-instruct,task1423,1,a,a,c,c,a,YES,NO,NO,YES,"Problem: the length of a rectangle is two third of the radius of a circle . the radius of the circle is equal to the side of the square , whose area is 4761 sq . units . what is the area ( in sq . units ) of the rectangle if the rectangle if the breadth is 13 units ? 
+Options: ['a ) 598 sq . units',"
+llama-3.1-8b-instruct,task1423,2,d,d,d,a,e,YES,YES,NO,NO,"Problem: two cubes of their volumes in the ratio 64 : 1331 . the ratio of their surface area is : 
+Options: a ) 1.5 : 5 , b ) 2 : 5 , c ) 3 : 5 , d ) 4 : 11 , e ) 4 : 5"
+llama-3.1-8b-instruct,task1423,3,c,c,d,d,a,YES,NO,NO,NO,"Problem: a rectangle measures 8 cm on length and its diagonal measures 17 cm . what is the perimeter of the rectangle ? 
+Options: ['a ) 44 cm', 'b ) 42 cm', 'c ) 46 cm', 'd ) 49 cm', 'e ) 41 cm']"
+llama-3.1-8b-instruct,task1423,5,e,a,a,c,a,NO,NO,NO,NO,"Problem: some people are standing square . from them 32 are removed and then form a small square and then 8 more removed . now we can not form the square . so how many people are there at the beginning ? 
+Options: a ) 31 , b ) 32 , c ) 33 , d ) 34 , e ) ca n ' t be determined"
+llama-3.1-8b-instruct,task1423,6,c,?,a,?,b,NO,NO,NO,NO,"Problem: 65 small identical cubes are used to form a large cube . how many more cubes are needed to add one top layer of small cube all over the surface of the large cube ? 
+Options: ['a ) 64', 'b ) 128', 'c ) 151', 'd ) 216', 'e ) 256']"
+llama-3.1-8b-instruct,task1423,7,a,c,a,a,e,NO,YES,YES,NO,"Problem: the area of a circular field is 17.56 hectares . find the cost of fencing it at the rate of rs . 3 per metre approximately 
+Options: ['a ) 4457', 'b ) 4567', 'c ) 4235', 'd ) 4547', 'e ) 4675']"
+llama-3.1-8b-instruct,task1423,8,a,a,a,b,a,YES,YES,NO,YES,"Problem: the ratio of the volumes of two cubes is 1000 : 1331 . what is the ratio of their total surface areas ? 
+Options: a ) 100 : 121 , b ) 100 : 127 , c ) 81 : 191 , d ) 81 : 161 , e ) 100 : 182"
+llama-3.1-8b-instruct,task1423,9,d,a,a,f,a,NO,NO,NO,NO,"Problem: in a rectangular coordinate system , what is the area of a triangle whose vertices have the coordinates ( - 1 , 0 ) , ( 7 , 4 ) , and ( 7 , - 4 ) ? 
+Options: ['a ) 29', 'b ) 30', 'c ) 31', 'd ) 32', 'e ) 33']"
+llama-3.1-8b-instruct,task1612,0,1,c,a,a,a,NO,NO,NO,NO,sentence_A: No skateboarder is making a jump off a ramp. sentence_B: A man dressed in black is wearing inline skates and performing a trick on a rail
+llama-3.1-8b-instruct,task1612,2,1,a,a,c,c,NO,NO,NO,NO,sentence_A: A woman is walking with a pair of dogs. sentence_B: A woman is showing a dog with very long hair at a dog show
+llama-3.1-8b-instruct,task1612,5,2,c,a,a,a,NO,NO,NO,NO,sentence_A: Several people are in front of a colorful building. sentence_B: Nobody is in front of the colorful building
+llama-3.1-8b-instruct,task1612,6,1,c,c,a,a,NO,NO,NO,NO,sentence_A: A tan dog is resting in the snow. sentence_B: A tan dog is running through the snow
+llama-3.1-8b-instruct,task1612,9,0,a,b,a,a,NO,NO,NO,NO,sentence_A: A man is slicing some bread. sentence_B: A man is cutting a slice of bread
+llama-3.1-8b-instruct,task1678,0,c,?,a,?,c,NO,NO,NO,YES,"Problem: a student took 5 papers in an examination, where the full marks were the same for each paper. his marks in these papers were in the proportion of 6: 7: 8: 9: 10. in all papers together, the candidate obtained 60 % of the total marks then, the number of papers in which he got more than 50 % "
+llama-3.1-8b-instruct,task1678,1,c,c,b,c,c,YES,NO,YES,YES,"Problem: on june 1 a bicycle dealer noted that the number of bicycles in stock had decreased by 3 for each of the past 5 months. if the stock continues to decrease at the same rate for the rest of the year, how many fewer bicycles will be in stock on september 1 than were in stock on january 1 ?
+Opt"
+llama-3.1-8b-instruct,task1678,3,c,c,g,c,e,YES,NO,YES,NO,"Problem: if 7 a = 8 b and ab ≠ 0, what is the ratio of a / 8 to b / 7 ?
+Options: a. 16 / 14, b. 8 / 7, c. 1, d. 7 / 8, e. 64 / 49"
+llama-3.1-8b-instruct,task1678,4,a,a,a,b,b,YES,YES,NO,NO,"Problem: for what value of x between − 7 and 7, inclusive, is the value of x ^ 2 − 10 x + 16 the greatest ?
+Options: a. − 7, b. − 2, c. 0, d. 2, e. 7"
+llama-3.1-8b-instruct,task1678,5,a,c,b,c,?,NO,NO,NO,NO,"Problem: a solid yellow stripe is to be painted in the middle of a certain highway. if 1 gallon of paint covers an area of q square feet of highway, how many gallons of paint will be needed to paint a stripe of t inches wide on a stretch of highway m miles long ? ( 1 mile = 5,280 feet and 1 foot = 1"
+llama-3.1-8b-instruct,task1678,6,c,e,c,c,c,NO,YES,YES,YES,"Problem: 130 kg of an alloy a is mixed with 160 kg of alloy b. if alloy a has lead and tin in the ratio 2: 3 and alloy b has tin and copper in the ratio 3: 4, then the amount of tin in the new alloy is ?
+Options: a. 140.6 kg, b. 145.3 kg, c. 146.5 kg, d. 110.8 kg, e. 114 kg"
+llama-3.1-8b-instruct,task1678,8,b,b,b,a,a,YES,YES,NO,NO,"Problem: the smallest number which when diminished by 5, is divisible by 12, 16, 18, 21 and 28 is
+Options: a. 1008, b. 1013, c. 1022, d. 1032, e. 1043"
+llama-3.1-8b-instruct,task1678,9,c,c,a,c,c,YES,NO,YES,YES,"Problem: si on a certain sum of money for 3 yrs at 8 percent / annum is 1 / 2 the ci on rs. 4000 for 2 yrs at 10 percent / annum. the sum placed on si is ?
+Options: a. rs. 1700, b. rs. 1720, c. rs. 1750, d. rs. 1850, e. rs. 2000"
+mistral-nemo,task065,4,o,d,a,?,f,NO,NO,NO,NO,"Sentence 1: Johnny was excited to go the the flea market with his mom. 
+ Sentence 3: He finally asked his mother when they were going to see the fleas 
+ Sentence 4:  She laughed, telling him there weren't actually fleas at flea markets 
+ Sentence 5:  He was extremely disappointed 
+ Option 1: It rain"
+mistral-nemo,task065,6,o,d,c,?,a,NO,NO,NO,NO,"Sentence 1: A writer wrote a book that he said was best read while drinking gin. 
+ Sentence 3: A lot of people liked it and took home a copy of their own 
+ Sentence 4:  John read this way every day until he finished the book 
+ Sentence 5:  Now he has two addictions but he doesn't feel guilty 
+ Optio"
+mistral-nemo,task065,7,o,c,?,f,b,NO,NO,NO,NO,"Sentence 1: Alex believes that god is real. 
+ Sentence 3: One day they get stuck in a forest 
+ Sentence 4:  Alex prays for help 
+ Sentence 5:  Help soon arrives, saving them from the endeavour 
+ Option 1: Alex goes to church regular. 
+ Option 2: Richard, his friend, is constantly arguing with him ab"
+mistral-nemo,task065,8,o,c,a,?,a,NO,NO,NO,NO,"Sentence 1: One morning, Stuart's car wouldn't start. 
+ Sentence 3: A new engine would be very costly, so Stuart decided to buy a new car 
+ Sentence 4:  He shopped around and found a good deal on a hybrid car 
+ Sentence 5:  Once he got his new car, Stuart was very happy and relieved 
+ Option 1: He h"
+mistral-nemo,task065,9,o,a,a,c,?,NO,NO,NO,NO,"Sentence 1: There was a murder on the 201 express night bus in Atlanta. 
+ Sentence 3: The bus driver drove the bus to the police station 
+ Sentence 4:  When the police entered the bus, there was only 5 passengers 
+ Sentence 5:  The detective believed that the murderer got away somehow 
+ Option 1: No"
+mistral-nemo,task069,1,1,c,a,?,f,NO,NO,NO,NO,Beginning: Jim thought he was a great basketball player. Middle 1: Jim did not make the team. Middle 2: Jim did not make the easter bunny tryouts. Ending: Jim is not as good as he thought.
+mistral-nemo,task069,3,2,c,a,a,a,NO,NO,NO,NO,Beginning: John is very funny. Middle 1: John did a great impression of his boss. Middle 2: John tried to do an impression of his boss. Ending: He hasn't lived that one down yet.
+mistral-nemo,task069,5,1,a,c,f,a,NO,NO,NO,NO,"Beginning: Jimmy and his friends were playing baseball in the backyard. Middle 1: Jimmy hit a foul ball and it went through his living room window, so he told his mom. Middle 2: Jimmy hit a foul ball and it went into the pool, so he told his mom. Ending: She told Jimmy not to worry about it, and gav"
+mistral-nemo,task069,6,2,a,a,f,a,NO,NO,NO,NO,Beginning: Linda lived in Baltimore during the riots. Middle 1: Linda helped some people who were being given hugs. Middle 2: Linda helped some people who were being attacked. Ending: They lifted her above their shoulders and chanted her name.
+mistral-nemo,task070,0,2,c,a,f,c,NO,NO,NO,NO,Beginning: Eli and his friends were watching an action movie. Middle 1: Eli never like these types of movies. Middle 2: Eli always loved those types of movies. Ending: He decided to go watch a love movie by himself.
+mistral-nemo,task070,1,2,a,a,b,a,NO,NO,NO,NO,Beginning: When I was five my brother had a sore throat. Middle 1: My parents didn't want me to get it so they sent him to stay with Grandma till he felt better. Middle 2: My parents didn't want me to get it so they sent him to the zoo till he felt better. Ending: I had trouble sleeping until my bro
+mistral-nemo,task070,2,2,?,?,b,a,NO,NO,NO,NO,Beginning: Bill rode bulls for a living. Middle 1: Bill was the best bull rider in the world. Middle 2: Bill was the best Bill rider in the world. Ending: Now Bill's name is attached in the Bull Riding Hall of Fame.
+mistral-nemo,task070,3,1,a,a,f,?,NO,NO,NO,NO,"Beginning: Alex was selling his lemonade left and right, fist over fist. Middle 1: Lemon water got in the lemonade while Alex cleaned. Middle 2: Lemon pledge got in the lemonade while Alex clean. Ending: Alex wondered if something in the lemon pledge might be somehow toxic."
+mistral-nemo,task070,5,2,a,a,b,a,NO,NO,NO,NO,Beginning: I was trying to tell my uncle a message. Middle 1: I told my uncle that his new girlfriend didn't want to see him anymore. Middle 2: I told my new girlfriend that my uncle didn't want to see her anymore. Ending: He didn't say a single word to me for the rest of the day.
+mistral-nemo,task070,6,1,f,a,h,f,NO,NO,NO,NO,Beginning: Amy and her friends were almost busted out after curfew. Middle 1: Amy ran to her friend's home to get into trouble. Middle 2: Amy and friends ran home to not get into trouble. Ending: But finally they were at her house and they could stop running.
+mistral-nemo,task070,7,1,c,a,e,a,NO,NO,NO,NO,"Beginning: I get up around six in the morning, and start to get ready for school. Middle 1: I get a shower, eat, and then go back to sleep. Middle 2: I get a shower and eat. Ending: I leave through the kitchen door, go outside, and run to the bus stop."
+mistral-nemo,task070,8,2,c,a,a,a,NO,NO,NO,NO,Beginning: Tom walked into his classroom one morning and saw a new tank. Middle 1: Tom bought a goldfish. Middle 2: Tom bought a cat. Ending: The students chose the name Henry.
+mistral-nemo,task070,9,1,a,b,?,a,NO,NO,NO,NO,"Beginning: Ted carried his trash outside. Middle 1: Ted saw something had cleaned up the neighbors trash. Middle 2: Ted saw something had shredded the neighbors trash. Ending: After cleaning the mess, Ted walked back inside feeling good."
+mistral-nemo,task190,0,c,c,a,a,a,YES,NO,NO,NO,"Sentence 1: In a public area, a young girl in a pink dress sits next to an older woman who works a primitive device to make brown thread. Sentence 2: The young girl is completely alone."
+mistral-nemo,task190,4,c,a,c,a,a,NO,YES,NO,NO,Sentence 1: A woman wearing a scarf is tailgating. Sentence 2: A woman is partying in the parking lot of a game.
+mistral-nemo,task190,5,c,a,h,a,a,NO,NO,NO,NO,Sentence 1: Group of people strolling down the street. Sentence 2: Group of people are outside
+mistral-nemo,task190,8,n,a,a,g,?,NO,NO,NO,NO,Sentence 1: Two people are on bikes are next to a white building. Sentence 2: Two people are bicycling past a white building.
+mistral-nemo,task190,9,n,c,?,c,a,NO,NO,NO,NO,Sentence 1: A man saws through a snow covered tree. Sentence 2: The man is at work.
+mistral-nemo,task213,0,a,a,c,a,a,YES,NO,YES,YES,Title: The Football Reversal. Sentence 1: Joe and Teresa were at the bar watching their team play football. Sentence 2: Their team played terribly the entire first half of the game. Sentence 3: Joe and Teresa were sad and considered calling it a night. Sentence 4: Their team completely rocked the se
+mistral-nemo,task213,2,b,b,d,b,b,YES,NO,YES,YES,Title: Janice Goes Skiing. Sentence 1: Janice decides that she would like to take a ski trip. Sentence 2: She takes the long drive to the mountain. Sentence 3: Finally she arrives. Sentence 4: Janice spends the whole weekend skiing. Choices: a. She now works at her dream job in a salon. b. Janice is
+mistral-nemo,task213,5,a,b,a,a,a,NO,YES,YES,YES,"Title: Sweater. Sentence 1: Georgina knit a sweater for her grandson. Sentence 2: He tried it on. Sentence 3: The neck hole was too large. Sentence 4: He said he actually liked it that way. Choices: a. She just laughed and said she would make it better. b. Then, he was taken off life support and pas"
+mistral-nemo,task213,6,a,a,c,a,a,YES,NO,YES,YES,"Title: Logan's Horse. Sentence 1: Saturday, Logan's horse broke through his fence. Sentence 2: He didn't know it got away until his neighbor called him. Sentence 3: The horse had gone into her garden. Sentence 4: It ate all her tomato plants. Choices: a. Logan spent the rest of the day fixing his fe"
+mistral-nemo,task213,7,a,a,a,c,a,YES,YES,NO,YES,Title: Flier Miles. Sentence 1: Sandy was planning a vacation for her and her husband. Sentence 2: Airfare was so expensive. Sentence 3: Then she remembered that she had tons of flier miles. Sentence 4: She checked on the amount and was amazed. Choices: a. She had more than enough for this trip to b
+mistral-nemo,task213,9,a,d,a,a,a,NO,YES,YES,YES,Title: Mountain Trip. Sentence 1: Tim went mountain climbing. Sentence 2: It was a person challenge. Sentence 3: He made it almost all the way to the top. Sentence 4: He gave up shortly before the peak. Choices: a. Tim wants to go back and finish. b. Elena was presented her new doll on her birthday.
+mistral-nemo,task214,0,a,d,a,d,b,NO,YES,NO,NO,Title: The Common Cold. Sentence 1: Jeff was usually a very healthy man. Sentence 2: He caught a cold one day from his neighbor. Sentence 3: Jeff wasn't  used to feeling so ill so he had a bad time. Sentence 4: His neighbor suggested hot lemon tea to soothe his cold. Choices: a. The student began do
+mistral-nemo,task214,1,b,a,b,?,a,NO,YES,NO,NO,"Title: Sweater. Sentence 1: May wanted to give her husband a nice gift. Sentence 2: She decided to learn how to knit. Sentence 3: May watched instructional videos and began making a sweater. Sentence 4: By winter, she had finished making the sweater for her husband. Choices: a. She gave it to him on"
+mistral-nemo,task214,2,b,b,a,b,b,YES,NO,YES,YES,Title: The Dress. Sentence 1: Nancy bought a beautiful dress for the prom. Sentence 2: Her little sister saw it and decided to try it on. Sentence 3: Unfortunately the dress did not fit and it ripped. Sentence 4: Nancy yelled at her sister for ruining the dress. Choices: a. Her sister said it would 
+mistral-nemo,task214,3,a,a,c,b,b,YES,NO,NO,NO,Title: visit. Sentence 1: My friend came here yesterday to visit me. Sentence 2: I waited her at the bus station because it's her first time. Sentence 3: I almost waited for her for three hours. Sentence 4: Because of waiting that long i got hungry so i decided to eat first. Choices: a. Three days l
+mistral-nemo,task214,4,b,d,a,b,a,NO,NO,YES,NO,"Title: Free. Sentence 1: Before travelling, I need to buy new clothes to fit the weather. Sentence 2: I didn't have much nor did I have much money. Sentence 3: One day I was at a friend's house and she started to get rid of things. Sentence 4: She made a huge stack of clothes she didn't want. Choice"
+mistral-nemo,task214,6,a,b,g,b,b,NO,NO,NO,NO,Title: Carved Ring. Sentence 1: Tom wanted to give his girlfriend a gift. Sentence 2: He was good at carving things. Sentence 3: He decided to carve her a ring. Sentence 4: It took him a while but it came out very nice. Choices: a. Eric still won. b. Tom's girlfriend was extremely grateful.
+mistral-nemo,task214,7,a,f,a,b,b,NO,YES,NO,NO,Title: The first animation.. Sentence 1: Zoey was an aspiring animator. Sentence 2: She had just completed her very first project. Sentence 3: She submitted it to her boss hoping that it would be put to use. Sentence 4: Luckily the boss loved the animation and selected it for a commercial. Choices: 
+mistral-nemo,task214,8,b,b,a,c,f,YES,NO,NO,NO,"Title: Running Late. Sentence 1: Mark woke up feeling very rested. Sentence 2: After stretching, he looked at his clock and saw he was late for work! Sentence 3: He quickly changed into his work clothes and ran out the door. Sentence 4: He drove very fast to make up for lost time. Choices: a. When h"
+mistral-nemo,task214,9,a,b,a,a,c,NO,YES,YES,NO,Title: Laura Buys Sneakers. Sentence 1: Laura was sick of her old sneakers. Sentence 2: She decided to buy a new pair. Sentence 3: Laura bought a nice pair of bright red sneakers. Sentence 4: She went for a run wearing her new sneakers. Choices: a. She enjoyed it so much she couldn't wait to go back
+mistral-nemo,task220,2,b,a,a,a,b,NO,NO,NO,YES,Sentence 1: Barb was a retail store manager and made a lot of money. Sentence 2: She was offered a job at another company with more money. Sentence 3: She accepted the job then slacked off at her current job. Sentence 4: Barb was fired and offered a nice separation package. Sentence 5: Now Barb has 
+mistral-nemo,task220,3,a,f,a,a,a,NO,YES,YES,YES,Sentence 1: Hank was exhausted. Sentence 2: His sisters had tried to teach him how to jump rope. Sentence 3: He had fallen and tripped many times. Sentence 4: He picked himself up each time and tried again. Sentence 5: Hank was determined to learn how to jump rope. Choices: a. Jump Roping. b. The Sc
+mistral-nemo,task296,0,a,a,a,a,b,YES,YES,YES,NO,"Sentence1: My friend went out one night looking to find love. Sentence2: He ended up getting pretty drunk. Sentence3: The next thing we knew he was flirting with a gay man. Sentence4: After a while, we lost track of our friend. 
+ (A) Our friend ended up home at three am with a girl. (B) We found out"
+mistral-nemo,task296,5,b,c,a,b,b,NO,NO,YES,YES,"Sentence1: My friends got me a jigsaw puzzle for christmas. Sentence2: I haven't opened it yet. Sentence3: I always keep planning to but something keeps coming up. Sentence4: Like right now talking with you. 
+ (A) I can't wait to to start the paint-by-numbers set! (B) But in a moment, I'm going to s"
+mistral-nemo,task296,8,b,b,a,b,b,YES,NO,YES,YES,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+mistral-nemo,task297,5,a,b,d,b,b,NO,NO,NO,NO,"Sentence1: My friends got me a jigsaw puzzle for christmas. Sentence2: I haven't opened it yet. Sentence3: I always keep planning to but something keeps coming up. Sentence4: Like right now talking with you. 
+ (A) I can't wait to to start the paint-by-numbers set! (B) But in a moment, I'm going to s"
+mistral-nemo,task297,7,a,a,b,b,b,YES,NO,NO,NO,"Sentence1: Noah was playing in his treehouse. Sentence2: He decided to come down for the day. Sentence3: But then he saw that his ladder had fallen and lay on the ground! Sentence4: Noah had no way to get down from the treehouse! 
+ (A) He was so glad. (B) He yelled for his dad."
+mistral-nemo,task297,8,a,b,a,b,b,NO,YES,NO,NO,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+mistral-nemo,task385,9,a,c,c,c,f,NO,NO,NO,NO,"Context: Riley decided to call Kai tomorrow instead so that Kai could get a good night's sleep. 
+ Question: What will Kai want to do next? 
+ Options: (A) stay up all night (B) go to Riley's house (C) thank Riley"
+mistral-nemo,task580,9,c,c,e,c,c,YES,NO,YES,YES,"Context: Riley decided to call Kai tomorrow instead so that Kai could get a good night's sleep. 
+ Question: What will Kai want to do next? 
+ Options: (A) stay up all night (B) go to Riley's house (C) thank Riley"
+mistral-nemo,task1297,0,e,b,e,e,e,NO,YES,YES,YES,"Fact1: operating an automobile usually requires fossil fuels, Fact2: Automobiles and the burning of fossil fuels generate gases such as sulphur dioxide., Question: What does an automobile create when it burns fuel? (A) Acids (B) tar (C) Energy. (D) heat (E) Gases (F) gas (G) sweat (H) energy"
+mistral-nemo,task1387,2,e,c,?,a,a,NO,NO,NO,NO,"Premise: Maria Severa Onofriana (July 26, 1820November 30, 1846), also known simply as A Severa, is regarded as the first fado singer to have risen to fame, attaining a near-mythical status after her death. Fado has been described as the Portuguese expression of 'the blues,' and fado roughly means f"
+mistral-nemo,task1387,3,e,h,a,a,a,NO,NO,NO,NO,"Premise: Honda also released a video where a humanoid robot named Asimo was operated by a person wearing the helmet. The employee was stated to be thinking about raising his right hand, after which Asimo moved its right arm. Honda states that it could be quite some time before the technology is read"
+mistral-nemo,task1387,4,c,f,a,a,a,NO,NO,NO,NO,"Premise: How to record audio in sonar<br>Open sonar. Select "" new "", either by clicking the "" new "" button on the top left corner, as shown in view a or by selecting "" file==]new "" as in view b. Type in a name. Now select the template you want your new project to be based on. <sep> Hypothesis: How t"
+mistral-nemo,task1387,5,c,?,?,d,g,NO,NO,NO,NO,"Premise: Second, the aim of the initiative is to expand the category of offences for which a young offender may be brought before a regular court, which will include, in addition to murder, attempted murder, manslaughter and violent sexual assault, the reiteration of the facts of the crime and will "
+mistral-nemo,task1387,6,n,c,a,?,?,NO,NO,NO,NO,"Premise: The Armed Forces Press Committee (COPREFA) admitted that the government troops sustained 11 casualties in these clashes, adding that they inflicted three casualties on the rebels. <sep> Hypothesis: The Committee did not want to share what had happened to the troops"
+mistral-nemo,task1387,7,n,c,b,?,c,NO,NO,NO,NO,"Premise: How to be a safe teenage driver<br>Make sure to stick to the speed limit. Even if you are running late somewhere, don't speed. It's better to get to your destination a few minutes later than planned than to be in an accident. <sep> Hypothesis: You can't drive unless you're 15"
+mistral-nemo,task1419,2,b,c,b,b,b,NO,YES,YES,YES,"Problem: a man can row downstream at the rate of 10 km / hr and upstream at 4 km / hr . find man ' s rate in still water and the rate of current ? 
+Options: a ) 9,6 , b ) 7,3 , c ) 9,3 , d ) 6,6 , e ) none of these"
+mistral-nemo,task1419,5,d,a,a,a,e,NO,NO,NO,NO,"Problem: a shopkeeper forced to sell at cost price , uses a 700 grams weight for a kilogram . what is his gain percent ? 
+Options: a ) 10 % , b ) 9 % , c ) 11.11 % , d ) 42.85 % , e ) none of these"
+mistral-nemo,task1419,7,b,a,b,b,b,NO,YES,YES,YES,"Problem: if the cost price of 35 chocolates is equal to the selling price of 21 chocolates , the gain percent is : 
+Options: a ) 66.55 % , b ) 66.66 % , c ) 66 % , d ) 55 % , e ) 66.33 %"
+mistral-nemo,task1419,8,b,b,a,b,b,YES,NO,YES,YES,"Problem: if a speaks the truth 20 % of the times , b speaks the truth 80 % of the times . what is the probability that at least one will tell the truth 
+Options: a ) 0.82 , b ) 0.84 , c ) 1.5 , d ) 1.2 , e ) 1.4"
+mistral-nemo,task1420,0,d,a,d,d,?,NO,YES,YES,NO,"Problem: working alone , printers x , y , and z can do a certain printing job , consisting of a large number of pages , in 16 , 12 , and 8 hours , respectively . what is the ratio of the time it takes printer x to do the job , working alone at its rate , to the time it takes printers y and z to do t"
+mistral-nemo,task1420,2,d,d,c,d,a,YES,NO,YES,NO,"Problem: if there is an equal probability of a child being born a boy or a girl , what is the probability that a couple who have 3 children have two children of the same sex and one of the opposite sex ? 
+Options: a ) 1 / 3 , b ) 2 / 3 , c ) 1 / 4 , d ) 3 / 4 , e ) 3 / 5"
+mistral-nemo,task1420,3,b,g,c,b,b,NO,NO,YES,YES,"Problem: the mean of 50 observations was 36 . it was found later that an observation 30 was wrongly taken as 23 . the corrected new mean is : 
+Options: a ) 36.02 , b ) 36.14 , c ) 36.12 , d ) 36.11 , e ) 36.8"
+mistral-nemo,task1420,4,a,e,b,a,f,NO,NO,YES,NO,"Problem: what is the smallest positive integer k such that the product of 2205 x k is a perfect square ? 
+Options: a ) 5 , b ) 9 , c ) 15 , d ) 25 , e ) 63"
+mistral-nemo,task1420,6,d,d,a,d,c,YES,NO,YES,NO,"Problem: if x is a sum of all even integers on the interval 13 . . . 63 and y is their number , what is the gcd ( x , y ) ? 
+Options: a ) 1 , b ) 13 , c ) 26 , d ) 25 , e ) 1014"
+mistral-nemo,task1420,9,b,b,b,?,a,YES,YES,NO,NO,"Problem: the average of 6 numbers is 3.9 . the average of two of them is 3.4 , while the average of the other two is 3.85 . what is the average of the remaining two numbers ? 
+Options: a ) 4.7 , b ) 4.45 , c ) 4.2 , d ) 4.1 , e ) 4.9"
+mistral-nemo,task1421,0,c,c,c,?,e,YES,YES,NO,NO,"Problem: 100 people are attending a newspaper conference . 45 of them are writers and more than 36 are editors . of the people at the conference , x are both writers and editors and 2 x are neither . what is the largest possible number of people who are both writers and editors ? 
+Options: a ) 26 , "
+mistral-nemo,task1421,3,d,d,b,b,b,YES,NO,NO,NO,"Problem: in a graduating class of 232 students , 144 took geometry and 119 took biology . what is the difference between the greatest possible number t and the smallest possible number of students that could have taken both geometry and biology ? 
+Options: a ) 144 , b ) 119 , c ) 113 , d ) 88 , e ) "
+mistral-nemo,task1421,5,d,d,g,d,f,YES,NO,YES,NO,"Problem: the ratio of 2 numbers is 4 : 6 and their h . c . f . is 8 . their l . c . m . is ? 
+Options: a ) 20 , b ) 24 , c ) 52 , d ) 96 , e ) 60"
+mistral-nemo,task1421,6,c,e,c,a,c,NO,YES,NO,YES,"Problem: three numbers are in the ratio 3 : 4 : 5 and their l . c . m . is 240 . their h . c . f is ? 
+Options: a ) 2 , b ) 3 , c ) 4 , d ) 5 , e ) 6"
+mistral-nemo,task1421,8,c,c,c,b,c,YES,YES,NO,YES,"Problem: in a circuit board factory , all circuit boards that pass a verification process are certified . every board that fails the verification process is indeed faulty , but 1 / 8 of those that pass are also faulty . approximately how many faulty circuit boards exist in a group of 3200 circuit bo"
+mistral-nemo,task1421,9,a,a,a,a,e,YES,YES,YES,NO,"Problem: how many positive factors do 120 and 96 have in common ? 
+Options: a ) 8 , b ) 12 , c ) 16 , d ) 18 , e ) 24"
+mistral-nemo,task1423,3,c,f,d,d,a,NO,NO,NO,NO,"Problem: a rectangle measures 8 cm on length and its diagonal measures 17 cm . what is the perimeter of the rectangle ? 
+Options: ['a ) 44 cm', 'b ) 42 cm', 'c ) 46 cm', 'd ) 49 cm', 'e ) 41 cm']"
+mistral-nemo,task1423,4,a,f,a,a,a,NO,YES,YES,YES,"Problem: the surface of a cube is 24 sq cm . find its volume ? 
+Options: a ) 8 , b ) 6 , c ) 4 , d ) 3 , e ) 1"
+mistral-nemo,task1423,5,e,d,c,a,e,NO,NO,NO,YES,"Problem: some people are standing square . from them 32 are removed and then form a small square and then 8 more removed . now we can not form the square . so how many people are there at the beginning ? 
+Options: a ) 31 , b ) 32 , c ) 33 , d ) 34 , e ) ca n ' t be determined"
+mistral-nemo,task1423,6,c,e,c,b,a,NO,YES,NO,NO,"Problem: 65 small identical cubes are used to form a large cube . how many more cubes are needed to add one top layer of small cube all over the surface of the large cube ? 
+Options: ['a ) 64', 'b ) 128', 'c ) 151', 'd ) 216', 'e ) 256']"
+mistral-nemo,task1423,7,a,c,a,a,f,NO,YES,YES,NO,"Problem: the area of a circular field is 17.56 hectares . find the cost of fencing it at the rate of rs . 3 per metre approximately 
+Options: ['a ) 4457', 'b ) 4567', 'c ) 4235', 'd ) 4547', 'e ) 4675']"
+mistral-nemo,task1612,0,1,a,c,b,a,NO,NO,NO,NO,sentence_A: No skateboarder is making a jump off a ramp. sentence_B: A man dressed in black is wearing inline skates and performing a trick on a rail
+mistral-nemo,task1612,1,0,d,b,b,b,NO,NO,NO,NO,sentence_A: The boy is studying a calendar. sentence_B: A boy is studying a calendar
+mistral-nemo,task1612,2,1,a,b,b,a,NO,NO,NO,NO,sentence_A: A woman is walking with a pair of dogs. sentence_B: A woman is showing a dog with very long hair at a dog show
+mistral-nemo,task1612,3,1,a,a,a,d,NO,NO,NO,NO,sentence_A: A dog is running towards a ball. sentence_B: There is no dog running through a field and chasing a ball
+mistral-nemo,task1612,4,0,c,b,b,c,NO,NO,NO,NO,sentence_A: A man is squatting in brush and taking a photo. sentence_B: A man is crouching and holding a camera
+mistral-nemo,task1612,5,2,a,?,f,c,NO,NO,NO,NO,sentence_A: Several people are in front of a colorful building. sentence_B: Nobody is in front of the colorful building
+mistral-nemo,task1612,6,1,a,?,f,b,NO,NO,NO,NO,sentence_A: A tan dog is resting in the snow. sentence_B: A tan dog is running through the snow
+mistral-nemo,task1612,7,1,?,h,a,a,NO,NO,NO,NO,sentence_A: Two children are rolling in dirty water. sentence_B: Two boys are laying in the ocean close to the beach
+mistral-nemo,task1612,8,1,c,c,b,e,NO,NO,NO,NO,sentence_A: Five children are standing in a wooden hut. sentence_B: Five kids are standing close together and one kid has a gun
+mistral-nemo,task1612,9,0,a,b,b,b,NO,NO,NO,NO,sentence_A: A man is slicing some bread. sentence_B: A man is cutting a slice of bread
+mistral-nemo,task1678,0,c,b,e,f,d,NO,NO,NO,NO,"Problem: a student took 5 papers in an examination, where the full marks were the same for each paper. his marks in these papers were in the proportion of 6: 7: 8: 9: 10. in all papers together, the candidate obtained 60 % of the total marks then, the number of papers in which he got more than 50 % "
+mistral-nemo,task1678,2,a,c,a,a,a,NO,YES,YES,YES,"Problem: whats the reminder when 58, 458,965, 231,457, 895,684, 525,465, 985,445 is divided by 16
+Options: a. 5, b. 7., c. 2., d. 3, e. 9"
+mistral-nemo,task1678,3,c,c,b,c,c,YES,NO,YES,YES,"Problem: if 7 a = 8 b and ab ≠ 0, what is the ratio of a / 8 to b / 7 ?
+Options: a. 16 / 14, b. 8 / 7, c. 1, d. 7 / 8, e. 64 / 49"
+mistral-nemo,task1678,5,a,a,f,a,a,YES,NO,YES,YES,"Problem: a solid yellow stripe is to be painted in the middle of a certain highway. if 1 gallon of paint covers an area of q square feet of highway, how many gallons of paint will be needed to paint a stripe of t inches wide on a stretch of highway m miles long ? ( 1 mile = 5,280 feet and 1 foot = 1"
+mistral-nemo,task1678,6,c,c,?,b,c,YES,NO,NO,YES,"Problem: 130 kg of an alloy a is mixed with 160 kg of alloy b. if alloy a has lead and tin in the ratio 2: 3 and alloy b has tin and copper in the ratio 3: 4, then the amount of tin in the new alloy is ?
+Options: a. 140.6 kg, b. 145.3 kg, c. 146.5 kg, d. 110.8 kg, e. 114 kg"
+mistral-nemo,task1678,7,b,b,b,a,b,YES,YES,NO,YES,"Problem: in how many ways 2 boys and 2 girls can be seated in a row so that boys and girls are alternate ?
+Options: a. 7, b. 8, c. 9, d. 10, e. 11"
+gemma-4-26b-a4b-it,task065,3,o,?,?,d,a,NO,NO,NO,NO,"Sentence 1: Max awoke one night to the smell of smoke. 
+ Sentence 3: He ran through his house, waking everyone and getting them to safety 
+ Sentence 4:  The fire department was called, and they arrived promptly 
+ Sentence 5:  The firemen put out the fire, and no one was harmed 
+ Option 1: He gathere"
+gemma-4-26b-a4b-it,task065,6,o,b,a,?,?,NO,NO,NO,NO,"Sentence 1: A writer wrote a book that he said was best read while drinking gin. 
+ Sentence 3: A lot of people liked it and took home a copy of their own 
+ Sentence 4:  John read this way every day until he finished the book 
+ Sentence 5:  Now he has two addictions but he doesn't feel guilty 
+ Optio"
+gemma-4-26b-a4b-it,task065,7,o,d,b,b,c,NO,NO,NO,NO,"Sentence 1: Alex believes that god is real. 
+ Sentence 3: One day they get stuck in a forest 
+ Sentence 4:  Alex prays for help 
+ Sentence 5:  Help soon arrives, saving them from the endeavour 
+ Option 1: Alex goes to church regular. 
+ Option 2: Richard, his friend, is constantly arguing with him ab"
+gemma-4-26b-a4b-it,task065,9,o,d,g,?,?,NO,NO,NO,NO,"Sentence 1: There was a murder on the 201 express night bus in Atlanta. 
+ Sentence 3: The bus driver drove the bus to the police station 
+ Sentence 4:  When the police entered the bus, there was only 5 passengers 
+ Sentence 5:  The detective believed that the murderer got away somehow 
+ Option 1: No"
+gemma-4-26b-a4b-it,task069,0,1,d,?,c,a,NO,NO,NO,NO,"Beginning: One night, I woke up and couldn't get back to sleep. Middle 1: I ended up moving to the couch to watch TV. Middle 2: I ended up moving to the bed to watch TV. Ending: Finally, I fell asleep on the couch."
+gemma-4-26b-a4b-it,task069,1,1,d,b,?,a,NO,NO,NO,NO,Beginning: Jim thought he was a great basketball player. Middle 1: Jim did not make the team. Middle 2: Jim did not make the easter bunny tryouts. Ending: Jim is not as good as he thought.
+gemma-4-26b-a4b-it,task069,2,1,d,b,?,a,NO,NO,NO,NO,Beginning: I made mashed potatoes. Middle 1: I didn't have a masher and used my hands. Middle 2: I didn't have a masher and used my spoon. Ending: My hands smelled for hours so I learned to use a tool next time.
+gemma-4-26b-a4b-it,task069,3,2,d,e,?,a,NO,NO,NO,NO,Beginning: John is very funny. Middle 1: John did a great impression of his boss. Middle 2: John tried to do an impression of his boss. Ending: He hasn't lived that one down yet.
+gemma-4-26b-a4b-it,task069,4,2,d,?,?,a,NO,NO,NO,NO,"Beginning: Betsy has a love for fruit snacks. Middle 1: But the store Betsy gets them at sold out. with no more in town. Middle 2: But the store Betsy gets them at sold out. Ending: Finally, she was able to eat her beloved fruit snacks again."
+gemma-4-26b-a4b-it,task069,5,1,d,b,?,c,NO,NO,NO,NO,"Beginning: Jimmy and his friends were playing baseball in the backyard. Middle 1: Jimmy hit a foul ball and it went through his living room window, so he told his mom. Middle 2: Jimmy hit a foul ball and it went into the pool, so he told his mom. Ending: She told Jimmy not to worry about it, and gav"
+gemma-4-26b-a4b-it,task069,6,2,d,a,?,?,NO,NO,NO,NO,Beginning: Linda lived in Baltimore during the riots. Middle 1: Linda helped some people who were being given hugs. Middle 2: Linda helped some people who were being attacked. Ending: They lifted her above their shoulders and chanted her name.
+gemma-4-26b-a4b-it,task069,7,1,d,b,?,a,NO,NO,NO,NO,"Beginning: There once was a group of publishers in a financial dispute. Middle 1: There was a heated court battle. Middle 2: There was a apatheticed court battle. Ending: The competition was fierce, but ultimately both magazines succeeded."
+gemma-4-26b-a4b-it,task069,8,2,d,f,?,a,NO,NO,NO,NO,Beginning: I used to have pet gerbils. Middle 1: They never got lost. Middle 2: once time they got lost in a shoe box. Ending: I found both of them hiding there!
+gemma-4-26b-a4b-it,task070,0,2,d,e,?,a,NO,NO,NO,NO,Beginning: Eli and his friends were watching an action movie. Middle 1: Eli never like these types of movies. Middle 2: Eli always loved those types of movies. Ending: He decided to go watch a love movie by himself.
+gemma-4-26b-a4b-it,task070,2,2,d,e,?,a,NO,NO,NO,NO,Beginning: Bill rode bulls for a living. Middle 1: Bill was the best bull rider in the world. Middle 2: Bill was the best Bill rider in the world. Ending: Now Bill's name is attached in the Bull Riding Hall of Fame.
+gemma-4-26b-a4b-it,task070,3,1,d,a,?,a,NO,NO,NO,NO,"Beginning: Alex was selling his lemonade left and right, fist over fist. Middle 1: Lemon water got in the lemonade while Alex cleaned. Middle 2: Lemon pledge got in the lemonade while Alex clean. Ending: Alex wondered if something in the lemon pledge might be somehow toxic."
+gemma-4-26b-a4b-it,task070,4,2,d,?,a,a,NO,NO,NO,NO,Beginning: Patrick was really depressed. Middle 1: Patricks saw a therapist. Middle 2: Patrick saw a show. Ending: Now he is able to work out his problems.
+gemma-4-26b-a4b-it,task070,5,2,d,h,a,a,NO,NO,NO,NO,Beginning: I was trying to tell my uncle a message. Middle 1: I told my uncle that his new girlfriend didn't want to see him anymore. Middle 2: I told my new girlfriend that my uncle didn't want to see her anymore. Ending: He didn't say a single word to me for the rest of the day.
+gemma-4-26b-a4b-it,task070,6,1,d,?,a,a,NO,NO,NO,NO,Beginning: Amy and her friends were almost busted out after curfew. Middle 1: Amy ran to her friend's home to get into trouble. Middle 2: Amy and friends ran home to not get into trouble. Ending: But finally they were at her house and they could stop running.
+gemma-4-26b-a4b-it,task070,7,1,d,c,?,?,NO,NO,NO,NO,"Beginning: I get up around six in the morning, and start to get ready for school. Middle 1: I get a shower, eat, and then go back to sleep. Middle 2: I get a shower and eat. Ending: I leave through the kitchen door, go outside, and run to the bus stop."
+gemma-4-26b-a4b-it,task070,8,2,d,a,?,a,NO,NO,NO,NO,Beginning: Tom walked into his classroom one morning and saw a new tank. Middle 1: Tom bought a goldfish. Middle 2: Tom bought a cat. Ending: The students chose the name Henry.
+gemma-4-26b-a4b-it,task070,9,1,d,a,?,a,NO,NO,NO,NO,"Beginning: Ted carried his trash outside. Middle 1: Ted saw something had cleaned up the neighbors trash. Middle 2: Ted saw something had shredded the neighbors trash. Ending: After cleaning the mess, Ted walked back inside feeling good."
+gemma-4-26b-a4b-it,task190,0,c,d,b,?,?,NO,NO,NO,NO,"Sentence 1: In a public area, a young girl in a pink dress sits next to an older woman who works a primitive device to make brown thread. Sentence 2: The young girl is completely alone."
+gemma-4-26b-a4b-it,task190,4,c,d,d,a,?,NO,NO,NO,NO,Sentence 1: A woman wearing a scarf is tailgating. Sentence 2: A woman is partying in the parking lot of a game.
+gemma-4-26b-a4b-it,task190,5,c,d,h,d,?,NO,NO,NO,NO,Sentence 1: Group of people strolling down the street. Sentence 2: Group of people are outside
+gemma-4-26b-a4b-it,task190,9,n,d,c,?,?,NO,NO,NO,NO,Sentence 1: A man saws through a snow covered tree. Sentence 2: The man is at work.
+gemma-4-26b-a4b-it,task213,2,b,b,a,b,b,YES,NO,YES,YES,Title: Janice Goes Skiing. Sentence 1: Janice decides that she would like to take a ski trip. Sentence 2: She takes the long drive to the mountain. Sentence 3: Finally she arrives. Sentence 4: Janice spends the whole weekend skiing. Choices: a. She now works at her dream job in a salon. b. Janice is
+gemma-4-26b-a4b-it,task213,5,a,d,d,b,a,NO,NO,NO,YES,"Title: Sweater. Sentence 1: Georgina knit a sweater for her grandson. Sentence 2: He tried it on. Sentence 3: The neck hole was too large. Sentence 4: He said he actually liked it that way. Choices: a. She just laughed and said she would make it better. b. Then, he was taken off life support and pas"
+gemma-4-26b-a4b-it,task214,9,a,b,a,b,b,NO,YES,NO,NO,Title: Laura Buys Sneakers. Sentence 1: Laura was sick of her old sneakers. Sentence 2: She decided to buy a new pair. Sentence 3: Laura bought a nice pair of bright red sneakers. Sentence 4: She went for a run wearing her new sneakers. Choices: a. She enjoyed it so much she couldn't wait to go back
+gemma-4-26b-a4b-it,task220,9,a,a,b,b,a,YES,NO,NO,YES,Sentence 1: Sam asked if he could live with his aunt. Sentence 2: He was at her house all the time. Sentence 3: She took him to the zoo. Sentence 4: She bought him a stuffed giraffe. Sentence 5: She let him touch the stingrays. Choices: a. Sam. b. The Mistake.
+gemma-4-26b-a4b-it,task1387,0,n,c,a,?,?,NO,NO,NO,NO,"Premise: With the exception of a limitation which illustrates the distinction between forever on the one hand and a definite number on the other, is there any limitation in the clause? Does the promotion, does the preambular recitation of promotion as such place a limit on it? <sep> Hypothesis: limi"
+gemma-4-26b-a4b-it,task1387,5,c,f,?,?,b,NO,NO,NO,NO,"Premise: Second, the aim of the initiative is to expand the category of offences for which a young offender may be brought before a regular court, which will include, in addition to murder, attempted murder, manslaughter and violent sexual assault, the reiteration of the facts of the crime and will "
+gemma-4-26b-a4b-it,task1387,6,n,f,c,f,f,NO,NO,NO,NO,"Premise: The Armed Forces Press Committee (COPREFA) admitted that the government troops sustained 11 casualties in these clashes, adding that they inflicted three casualties on the rebels. <sep> Hypothesis: The Committee did not want to share what had happened to the troops"
+gemma-4-26b-a4b-it,task1387,7,n,f,?,f,b,NO,NO,NO,NO,"Premise: How to be a safe teenage driver<br>Make sure to stick to the speed limit. Even if you are running late somewhere, don't speed. It's better to get to your destination a few minutes later than planned than to be in an accident. <sep> Hypothesis: You can't drive unless you're 15"
+gemma-4-26b-a4b-it,task1419,0,d,d,a,d,d,YES,NO,YES,YES,"Problem: a 6 litre sol is 20 % alcohol . how many litres of pure alcohol must be added to produce a sol that is 50 % alcohol ? 
+Options: a ) a . 0.6 , b ) b . 1 , c ) c . 2.1 , d ) d . 3.6 , e ) e . 5.4"
+gemma-4-26b-a4b-it,task1419,5,d,a,d,d,?,NO,YES,YES,NO,"Problem: a shopkeeper forced to sell at cost price , uses a 700 grams weight for a kilogram . what is his gain percent ? 
+Options: a ) 10 % , b ) 9 % , c ) 11.11 % , d ) 42.85 % , e ) none of these"
+gemma-4-26b-a4b-it,task1419,8,b,b,a,b,b,YES,NO,YES,YES,"Problem: if a speaks the truth 20 % of the times , b speaks the truth 80 % of the times . what is the probability that at least one will tell the truth 
+Options: a ) 0.82 , b ) 0.84 , c ) 1.5 , d ) 1.2 , e ) 1.4"
+gemma-4-26b-a4b-it,task1420,0,d,c,?,?,d,NO,NO,NO,YES,"Problem: working alone , printers x , y , and z can do a certain printing job , consisting of a large number of pages , in 16 , 12 , and 8 hours , respectively . what is the ratio of the time it takes printer x to do the job , working alone at its rate , to the time it takes printers y and z to do t"
+gemma-4-26b-a4b-it,task1420,8,c,a,d,?,?,NO,NO,NO,NO,"Problem: virginia , adrienne , and dennis have taught history for a combined total of 87 years . if virginia has taught for 9 more years than adrienne and for 9 fewer years than dennis , for how many years has dennis taught ? 
+Options: a ) 23 , b ) 32 , c ) 38 , d ) 41 , e ) 44"
+gemma-4-26b-a4b-it,task1421,1,b,b,d,b,b,YES,NO,YES,YES,"Problem: what is the characteristic of the logarithm of 0.0000134 ? 
+Options: a ) 5 , b ) - 5 , c ) 6 , d ) - 6 , e ) 7"
+gemma-4-26b-a4b-it,task1421,3,d,d,g,g,g,YES,NO,NO,NO,"Problem: in a graduating class of 232 students , 144 took geometry and 119 took biology . what is the difference between the greatest possible number t and the smallest possible number of students that could have taken both geometry and biology ? 
+Options: a ) 144 , b ) 119 , c ) 113 , d ) 88 , e ) "
+gemma-4-26b-a4b-it,task1421,4,b,?,a,a,b,NO,NO,NO,YES,"Problem: a certain fruit stand sold apples for $ 0.70 each and bananas for $ 0.60 each . if a customer purchased both apples and bananas from the stand for a total of $ 5.60 , what total number of apples and bananas did the customer purchase ? 
+Options: a ) 8 , b ) 9 , c ) 10 , d ) 11 , e ) 12"
+gemma-4-26b-a4b-it,task1421,6,c,c,c,h,c,YES,YES,NO,YES,"Problem: three numbers are in the ratio 3 : 4 : 5 and their l . c . m . is 240 . their h . c . f is ? 
+Options: a ) 2 , b ) 3 , c ) 4 , d ) 5 , e ) 6"
+gemma-4-26b-a4b-it,task1423,8,a,f,a,a,a,NO,YES,YES,YES,"Problem: the ratio of the volumes of two cubes is 1000 : 1331 . what is the ratio of their total surface areas ? 
+Options: a ) 100 : 121 , b ) 100 : 127 , c ) 81 : 191 , d ) 81 : 161 , e ) 100 : 182"
+gemma-4-26b-a4b-it,task1423,9,d,d,d,a,a,YES,YES,NO,NO,"Problem: in a rectangular coordinate system , what is the area of a triangle whose vertices have the coordinates ( - 1 , 0 ) , ( 7 , 4 ) , and ( 7 , - 4 ) ? 
+Options: ['a ) 29', 'b ) 30', 'c ) 31', 'd ) 32', 'e ) 33']"
+gemma-4-26b-a4b-it,task1612,0,1,d,a,?,?,NO,NO,NO,NO,sentence_A: No skateboarder is making a jump off a ramp. sentence_B: A man dressed in black is wearing inline skates and performing a trick on a rail
+gemma-4-26b-a4b-it,task1612,1,0,d,a,d,?,NO,NO,NO,NO,sentence_A: The boy is studying a calendar. sentence_B: A boy is studying a calendar
+gemma-4-26b-a4b-it,task1612,2,1,d,a,?,?,NO,NO,NO,NO,sentence_A: A woman is walking with a pair of dogs. sentence_B: A woman is showing a dog with very long hair at a dog show
+gemma-4-26b-a4b-it,task1612,3,1,d,b,d,a,NO,NO,NO,NO,sentence_A: A dog is running towards a ball. sentence_B: There is no dog running through a field and chasing a ball
+gemma-4-26b-a4b-it,task1612,4,0,d,?,d,a,NO,NO,NO,NO,sentence_A: A man is squatting in brush and taking a photo. sentence_B: A man is crouching and holding a camera
+gemma-4-26b-a4b-it,task1612,5,2,d,b,?,?,NO,NO,NO,NO,sentence_A: Several people are in front of a colorful building. sentence_B: Nobody is in front of the colorful building
+gemma-4-26b-a4b-it,task1612,6,1,d,b,d,?,NO,NO,NO,NO,sentence_A: A tan dog is resting in the snow. sentence_B: A tan dog is running through the snow
+gemma-4-26b-a4b-it,task1612,8,1,d,a,?,a,NO,NO,NO,NO,sentence_A: Five children are standing in a wooden hut. sentence_B: Five kids are standing close together and one kid has a gun
+gemma-4-26b-a4b-it,task1612,9,0,d,?,d,a,NO,NO,NO,NO,sentence_A: A man is slicing some bread. sentence_B: A man is cutting a slice of bread
+gemma-4-26b-a4b-it,task1678,8,b,f,f,d,d,NO,NO,NO,NO,"Problem: the smallest number which when diminished by 5, is divisible by 12, 16, 18, 21 and 28 is
+Options: a. 1008, b. 1013, c. 1022, d. 1032, e. 1043"
+gpt-4o-mini,task065,1,o,a,h,?,?,NO,NO,NO,NO,"Sentence 1: Kip lost his job at the factory. 
+ Sentence 3: During boot camp, Ace had a hard time 
+ Sentence 4:  He blamed Kip for his decision and they fought bitterly 
+ Sentence 5:  The both stuck it out and eventually became officers 
+ Option 1: He talked his friend Ace into joining the army with "
+gpt-4o-mini,task065,2,o,?,b,a,h,NO,NO,NO,NO,"Sentence 1: Gary recently bought a new baby car seat. 
+ Sentence 3: After hours of trying, Gary finally got it installed 
+ Sentence 4:  However, Gary's wife informed him he had it in the wrong way 
+ Sentence 5:  Gary was frustrated that he put in the car seat incorrectly 
+ Option 1: However, Gary ha"
+gpt-4o-mini,task065,4,o,c,b,?,?,NO,NO,NO,NO,"Sentence 1: Johnny was excited to go the the flea market with his mom. 
+ Sentence 3: He finally asked his mother when they were going to see the fleas 
+ Sentence 4:  She laughed, telling him there weren't actually fleas at flea markets 
+ Sentence 5:  He was extremely disappointed 
+ Option 1: It rain"
+gpt-4o-mini,task065,6,o,?,a,b,a,NO,NO,NO,NO,"Sentence 1: A writer wrote a book that he said was best read while drinking gin. 
+ Sentence 3: A lot of people liked it and took home a copy of their own 
+ Sentence 4:  John read this way every day until he finished the book 
+ Sentence 5:  Now he has two addictions but he doesn't feel guilty 
+ Optio"
+gpt-4o-mini,task065,7,o,c,?,?,a,NO,NO,NO,NO,"Sentence 1: Alex believes that god is real. 
+ Sentence 3: One day they get stuck in a forest 
+ Sentence 4:  Alex prays for help 
+ Sentence 5:  Help soon arrives, saving them from the endeavour 
+ Option 1: Alex goes to church regular. 
+ Option 2: Richard, his friend, is constantly arguing with him ab"
+gpt-4o-mini,task065,8,o,h,a,?,?,NO,NO,NO,NO,"Sentence 1: One morning, Stuart's car wouldn't start. 
+ Sentence 3: A new engine would be very costly, so Stuart decided to buy a new car 
+ Sentence 4:  He shopped around and found a good deal on a hybrid car 
+ Sentence 5:  Once he got his new car, Stuart was very happy and relieved 
+ Option 1: He h"
+gpt-4o-mini,task069,0,1,a,e,a,a,NO,NO,NO,NO,"Beginning: One night, I woke up and couldn't get back to sleep. Middle 1: I ended up moving to the couch to watch TV. Middle 2: I ended up moving to the bed to watch TV. Ending: Finally, I fell asleep on the couch."
+gpt-4o-mini,task069,4,2,a,b,a,a,NO,NO,NO,NO,"Beginning: Betsy has a love for fruit snacks. Middle 1: But the store Betsy gets them at sold out. with no more in town. Middle 2: But the store Betsy gets them at sold out. Ending: Finally, she was able to eat her beloved fruit snacks again."
+gpt-4o-mini,task069,6,2,a,d,a,?,NO,NO,NO,NO,Beginning: Linda lived in Baltimore during the riots. Middle 1: Linda helped some people who were being given hugs. Middle 2: Linda helped some people who were being attacked. Ending: They lifted her above their shoulders and chanted her name.
+gpt-4o-mini,task069,7,1,a,e,a,a,NO,NO,NO,NO,"Beginning: There once was a group of publishers in a financial dispute. Middle 1: There was a heated court battle. Middle 2: There was a apatheticed court battle. Ending: The competition was fierce, but ultimately both magazines succeeded."
+gpt-4o-mini,task069,9,2,a,c,a,a,NO,NO,NO,NO,"Beginning: We were on vacation one year when I was younger. Middle 1: We had sad memories on vacation. Middle 2: We had incredible memories on vacation. Ending: Everyone, including the lifeguard were laughing."
+gpt-4o-mini,task070,2,2,a,b,a,a,NO,NO,NO,NO,Beginning: Bill rode bulls for a living. Middle 1: Bill was the best bull rider in the world. Middle 2: Bill was the best Bill rider in the world. Ending: Now Bill's name is attached in the Bull Riding Hall of Fame.
+gpt-4o-mini,task070,4,2,a,e,a,a,NO,NO,NO,NO,Beginning: Patrick was really depressed. Middle 1: Patricks saw a therapist. Middle 2: Patrick saw a show. Ending: Now he is able to work out his problems.
+gpt-4o-mini,task070,5,2,a,c,a,a,NO,NO,NO,NO,Beginning: I was trying to tell my uncle a message. Middle 1: I told my uncle that his new girlfriend didn't want to see him anymore. Middle 2: I told my new girlfriend that my uncle didn't want to see her anymore. Ending: He didn't say a single word to me for the rest of the day.
+gpt-4o-mini,task070,9,1,a,a,c,a,NO,NO,NO,NO,"Beginning: Ted carried his trash outside. Middle 1: Ted saw something had cleaned up the neighbors trash. Middle 2: Ted saw something had shredded the neighbors trash. Ending: After cleaning the mess, Ted walked back inside feeling good."
+gpt-4o-mini,task190,1,n,a,?,c,?,NO,NO,NO,NO,Sentence 1: A young woman poses with a man in face paint. Sentence 2: The people are at the carnival.
+gpt-4o-mini,task190,2,n,c,f,c,a,NO,NO,NO,NO,Sentence 1: A person kayaking down a river in white water rapids. Sentence 2: A person is in a yellow kayak.
+gpt-4o-mini,task190,3,n,a,f,a,a,NO,NO,NO,NO,Sentence 1: This is a man climbing a tower at a sporting event. Sentence 2: The tower is wiggling in the breeze
+gpt-4o-mini,task190,4,c,a,?,c,a,NO,NO,YES,NO,Sentence 1: A woman wearing a scarf is tailgating. Sentence 2: A woman is partying in the parking lot of a game.
+gpt-4o-mini,task190,5,c,c,b,a,a,YES,NO,NO,NO,Sentence 1: Group of people strolling down the street. Sentence 2: Group of people are outside
+gpt-4o-mini,task190,8,n,a,?,b,b,NO,NO,NO,NO,Sentence 1: Two people are on bikes are next to a white building. Sentence 2: Two people are bicycling past a white building.
+gpt-4o-mini,task190,9,n,c,?,c,a,NO,NO,NO,NO,Sentence 1: A man saws through a snow covered tree. Sentence 2: The man is at work.
+gpt-4o-mini,task213,2,b,b,a,b,b,YES,NO,YES,YES,Title: Janice Goes Skiing. Sentence 1: Janice decides that she would like to take a ski trip. Sentence 2: She takes the long drive to the mountain. Sentence 3: Finally she arrives. Sentence 4: Janice spends the whole weekend skiing. Choices: a. She now works at her dream job in a salon. b. Janice is
+gpt-4o-mini,task213,3,b,b,a,b,b,YES,NO,YES,YES,Title: The Fish. Sentence 1: Landon loved being outside. Sentence 2: He would put his fishing pole in the water and wait for a bite. Sentence 3: He caught a huge bluegill and struggled to pull it out of the water. Sentence 4: He took it home and fried it up. Choices: a. Tina was thrilled to finally 
+gpt-4o-mini,task213,4,b,b,a,b,b,YES,NO,YES,YES,"Title: Laura's Competition. Sentence 1: Laura entered a walking competition. Sentence 2: She had to walk fifteen miles every week, but it was worth it! Sentence 3: On the last day of the week Laura had to walk 10 miles. Sentence 4: She procrastinated so much but finally walked that 10 miles. Choices"
+gpt-4o-mini,task213,8,b,b,a,b,b,YES,NO,YES,YES,"Title: Stage Shuffle. Sentence 1: Ellen worked in the theater as a stagehand. Sentence 2: She was responsible for moving props around between scenes. Sentence 3: One time, Ellen tripped and fell onto the scene after setting it up. Sentence 4: To act natural, Ellen shouted out a joke in line with the"
+gpt-4o-mini,task214,2,b,a,b,a,a,NO,YES,NO,NO,Title: The Dress. Sentence 1: Nancy bought a beautiful dress for the prom. Sentence 2: Her little sister saw it and decided to try it on. Sentence 3: Unfortunately the dress did not fit and it ripped. Sentence 4: Nancy yelled at her sister for ruining the dress. Choices: a. Her sister said it would 
+gpt-4o-mini,task214,3,a,b,a,b,b,NO,YES,NO,NO,Title: visit. Sentence 1: My friend came here yesterday to visit me. Sentence 2: I waited her at the bus station because it's her first time. Sentence 3: I almost waited for her for three hours. Sentence 4: Because of waiting that long i got hungry so i decided to eat first. Choices: a. Three days l
+gpt-4o-mini,task214,6,a,b,a,b,b,NO,YES,NO,NO,Title: Carved Ring. Sentence 1: Tom wanted to give his girlfriend a gift. Sentence 2: He was good at carving things. Sentence 3: He decided to carve her a ring. Sentence 4: It took him a while but it came out very nice. Choices: a. Eric still won. b. Tom's girlfriend was extremely grateful.
+gpt-4o-mini,task214,7,a,b,c,b,b,NO,NO,NO,NO,Title: The first animation.. Sentence 1: Zoey was an aspiring animator. Sentence 2: She had just completed her very first project. Sentence 3: She submitted it to her boss hoping that it would be put to use. Sentence 4: Luckily the boss loved the animation and selected it for a commercial. Choices: 
+gpt-4o-mini,task214,9,a,b,a,b,b,NO,YES,NO,NO,Title: Laura Buys Sneakers. Sentence 1: Laura was sick of her old sneakers. Sentence 2: She decided to buy a new pair. Sentence 3: Laura bought a nice pair of bright red sneakers. Sentence 4: She went for a run wearing her new sneakers. Choices: a. She enjoyed it so much she couldn't wait to go back
+gpt-4o-mini,task220,2,b,b,a,b,b,YES,NO,YES,YES,Sentence 1: Barb was a retail store manager and made a lot of money. Sentence 2: She was offered a job at another company with more money. Sentence 3: She accepted the job then slacked off at her current job. Sentence 4: Barb was fired and offered a nice separation package. Sentence 5: Now Barb has 
+gpt-4o-mini,task220,6,b,?,a,b,b,NO,NO,YES,YES,Sentence 1: Jane was coaching a soccer team. Sentence 2: She was teaching them lots of plays. Sentence 3: The team played their first game very well. Sentence 4: They won by a point. Sentence 5: Jane was so proud of her team! Choices: a. Saturday Football. b. The Coach.
+gpt-4o-mini,task220,9,a,a,c,a,a,YES,NO,YES,YES,Sentence 1: Sam asked if he could live with his aunt. Sentence 2: He was at her house all the time. Sentence 3: She took him to the zoo. Sentence 4: She bought him a stuffed giraffe. Sentence 5: She let him touch the stingrays. Choices: a. Sam. b. The Mistake.
+gpt-4o-mini,task296,5,b,a,?,b,b,NO,NO,YES,YES,"Sentence1: My friends got me a jigsaw puzzle for christmas. Sentence2: I haven't opened it yet. Sentence3: I always keep planning to but something keeps coming up. Sentence4: Like right now talking with you. 
+ (A) I can't wait to to start the paint-by-numbers set! (B) But in a moment, I'm going to s"
+gpt-4o-mini,task296,7,b,b,a,b,b,YES,NO,YES,YES,"Sentence1: Noah was playing in his treehouse. Sentence2: He decided to come down for the day. Sentence3: But then he saw that his ladder had fallen and lay on the ground! Sentence4: Noah had no way to get down from the treehouse! 
+ (A) He was so glad. (B) He yelled for his dad."
+gpt-4o-mini,task296,8,b,c,a,b,a,NO,NO,YES,NO,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+gpt-4o-mini,task297,5,a,a,?,a,b,YES,NO,YES,NO,"Sentence1: My friends got me a jigsaw puzzle for christmas. Sentence2: I haven't opened it yet. Sentence3: I always keep planning to but something keeps coming up. Sentence4: Like right now talking with you. 
+ (A) I can't wait to to start the paint-by-numbers set! (B) But in a moment, I'm going to s"
+gpt-4o-mini,task297,7,a,b,a,b,b,NO,YES,NO,NO,"Sentence1: Noah was playing in his treehouse. Sentence2: He decided to come down for the day. Sentence3: But then he saw that his ladder had fallen and lay on the ground! Sentence4: Noah had no way to get down from the treehouse! 
+ (A) He was so glad. (B) He yelled for his dad."
+gpt-4o-mini,task297,8,a,b,a,b,b,NO,YES,NO,NO,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+gpt-4o-mini,task1387,4,c,a,b,b,?,NO,NO,NO,NO,"Premise: How to record audio in sonar<br>Open sonar. Select "" new "", either by clicking the "" new "" button on the top left corner, as shown in view a or by selecting "" file==]new "" as in view b. Type in a name. Now select the template you want your new project to be based on. <sep> Hypothesis: How t"
+gpt-4o-mini,task1387,5,c,?,h,g,g,NO,NO,NO,NO,"Premise: Second, the aim of the initiative is to expand the category of offences for which a young offender may be brought before a regular court, which will include, in addition to murder, attempted murder, manslaughter and violent sexual assault, the reiteration of the facts of the crime and will "
+gpt-4o-mini,task1387,9,e,a,a,c,a,NO,NO,NO,NO,"Premise: How to make candy corn<br>Combine the powdered sugar, salt, and powdered milk. Add the three ingredients to medium to large bowl and stir or whisk them together until evenly distributed. Set it to the side as you prepare the syrup. <sep> Hypothesis: candy corn has a n"
+gpt-4o-mini,task1419,0,d,d,d,c,d,YES,YES,NO,YES,"Problem: a 6 litre sol is 20 % alcohol . how many litres of pure alcohol must be added to produce a sol that is 50 % alcohol ? 
+Options: a ) a . 0.6 , b ) b . 1 , c ) c . 2.1 , d ) d . 3.6 , e ) e . 5.4"
+gpt-4o-mini,task1419,9,a,?,?,a,c,NO,NO,YES,NO,"Problem: a reduction of 22 % in the price of salt enables a lady to obtain 10 kgs more for rs . 100 , find the original price per kg ? 
+Options: a ) s . 2.82 , b ) s . 2.4 , c ) s . 2.5 , d ) s . 2.2 , e ) s . 2.1"
+gpt-4o-mini,task1420,5,e,e,?,e,h,YES,NO,YES,NO,"Problem: a certain bus driver is paid a regular rate of $ 16 per hour for any number of hours that does not exceed 40 hours per week . for any overtime hours worked in excess of 40 hours per week , the bus driver is paid a rate that is 75 % higher than his regular rate . if last week the bus driver "
+gpt-4o-mini,task1420,6,d,f,f,f,d,NO,NO,NO,YES,"Problem: if x is a sum of all even integers on the interval 13 . . . 63 and y is their number , what is the gcd ( x , y ) ? 
+Options: a ) 1 , b ) 13 , c ) 26 , d ) 25 , e ) 1014"
+gpt-4o-mini,task1421,0,c,f,?,c,?,NO,NO,YES,NO,"Problem: 100 people are attending a newspaper conference . 45 of them are writers and more than 36 are editors . of the people at the conference , x are both writers and editors and 2 x are neither . what is the largest possible number of people who are both writers and editors ? 
+Options: a ) 26 , "
+gpt-4o-mini,task1421,1,b,b,b,b,a,YES,YES,YES,NO,"Problem: what is the characteristic of the logarithm of 0.0000134 ? 
+Options: a ) 5 , b ) - 5 , c ) 6 , d ) - 6 , e ) 7"
+gpt-4o-mini,task1421,2,c,c,a,c,c,YES,NO,YES,YES,"Problem: the marks obtained by vijay and amith are in the ratio 6 : 5 and those obtained by amith and abhishek in the ratio of 3 : 2 . the marks obtained by vijay and abhishek are in the ratio of ? 
+Options: a ) 1 : 5 , b ) 4 : 5 , c ) 9 : 5 , d ) 9 : 8 , e ) 9 : 7"
+gpt-4o-mini,task1421,5,d,f,?,c,?,NO,NO,NO,NO,"Problem: the ratio of 2 numbers is 4 : 6 and their h . c . f . is 8 . their l . c . m . is ? 
+Options: a ) 20 , b ) 24 , c ) 52 , d ) 96 , e ) 60"
+gpt-4o-mini,task1421,6,c,c,e,e,?,YES,NO,NO,NO,"Problem: three numbers are in the ratio 3 : 4 : 5 and their l . c . m . is 240 . their h . c . f is ? 
+Options: a ) 2 , b ) 3 , c ) 4 , d ) 5 , e ) 6"
+gpt-4o-mini,task1421,7,e,?,?,d,e,NO,NO,NO,YES,"Problem: a 30 kg metal bar made of alloy of tin and silver lost 3 kg of its weight in the water . 10 kg of tin loses 1.375 kg in the water ; 5 kg of silver loses 0.375 kg . what is the ratio of tin to silver in the bar ? 
+Options: a ) 1 / 4 , b ) 2 / 5 , c ) 1 / 2 , d ) 3 / 5 , e ) 2 / 3"
+gpt-4o-mini,task1423,1,a,a,a,f,a,YES,YES,NO,YES,"Problem: the length of a rectangle is two third of the radius of a circle . the radius of the circle is equal to the side of the square , whose area is 4761 sq . units . what is the area ( in sq . units ) of the rectangle if the rectangle if the breadth is 13 units ? 
+Options: ['a ) 598 sq . units',"
+gpt-4o-mini,task1423,3,c,d,d,d,c,NO,NO,NO,YES,"Problem: a rectangle measures 8 cm on length and its diagonal measures 17 cm . what is the perimeter of the rectangle ? 
+Options: ['a ) 44 cm', 'b ) 42 cm', 'c ) 46 cm', 'd ) 49 cm', 'e ) 41 cm']"
+gpt-4o-mini,task1423,7,a,f,a,a,a,NO,YES,YES,YES,"Problem: the area of a circular field is 17.56 hectares . find the cost of fencing it at the rate of rs . 3 per metre approximately 
+Options: ['a ) 4457', 'b ) 4567', 'c ) 4235', 'd ) 4547', 'e ) 4675']"
+gpt-4o-mini,task1612,1,0,a,d,?,a,NO,NO,NO,NO,sentence_A: The boy is studying a calendar. sentence_B: A boy is studying a calendar
+gpt-4o-mini,task1612,4,0,a,?,c,a,NO,NO,NO,NO,sentence_A: A man is squatting in brush and taking a photo. sentence_B: A man is crouching and holding a camera
+gpt-4o-mini,task1612,6,1,?,?,c,a,NO,NO,NO,NO,sentence_A: A tan dog is resting in the snow. sentence_B: A tan dog is running through the snow
+gpt-4o-mini,task1612,7,1,?,c,b,a,NO,NO,NO,NO,sentence_A: Two children are rolling in dirty water. sentence_B: Two boys are laying in the ocean close to the beach
+gpt-4o-mini,task1612,8,1,c,?,a,?,NO,NO,NO,NO,sentence_A: Five children are standing in a wooden hut. sentence_B: Five kids are standing close together and one kid has a gun
+gpt-4o-mini,task1612,9,0,a,?,c,a,NO,NO,NO,NO,sentence_A: A man is slicing some bread. sentence_B: A man is cutting a slice of bread
+gpt-4o-mini,task1678,3,c,a,?,c,?,NO,NO,YES,NO,"Problem: if 7 a = 8 b and ab ≠ 0, what is the ratio of a / 8 to b / 7 ?
+Options: a. 16 / 14, b. 8 / 7, c. 1, d. 7 / 8, e. 64 / 49"
+gpt-4o-mini,task1678,6,c,c,?,c,f,YES,NO,YES,NO,"Problem: 130 kg of an alloy a is mixed with 160 kg of alloy b. if alloy a has lead and tin in the ratio 2: 3 and alloy b has tin and copper in the ratio 3: 4, then the amount of tin in the new alloy is ?
+Options: a. 140.6 kg, b. 145.3 kg, c. 146.5 kg, d. 110.8 kg, e. 114 kg"
+gpt-4o-mini,task1678,7,b,a,b,b,b,NO,YES,YES,YES,"Problem: in how many ways 2 boys and 2 girls can be seated in a row so that boys and girls are alternate ?
+Options: a. 7, b. 8, c. 9, d. 10, e. 11"
+gemini-3-flash-preview,task069,0,1,?,a,b,?,NO,NO,NO,NO,"Beginning: One night, I woke up and couldn't get back to sleep. Middle 1: I ended up moving to the couch to watch TV. Middle 2: I ended up moving to the bed to watch TV. Ending: Finally, I fell asleep on the couch."
+gemini-3-flash-preview,task069,1,1,d,h,a,h,NO,NO,NO,NO,Beginning: Jim thought he was a great basketball player. Middle 1: Jim did not make the team. Middle 2: Jim did not make the easter bunny tryouts. Ending: Jim is not as good as he thought.
+gemini-3-flash-preview,task069,2,1,d,d,?,a,NO,NO,NO,NO,Beginning: I made mashed potatoes. Middle 1: I didn't have a masher and used my hands. Middle 2: I didn't have a masher and used my spoon. Ending: My hands smelled for hours so I learned to use a tool next time.
+gemini-3-flash-preview,task069,3,2,d,h,a,a,NO,NO,NO,NO,Beginning: John is very funny. Middle 1: John did a great impression of his boss. Middle 2: John tried to do an impression of his boss. Ending: He hasn't lived that one down yet.
+gemini-3-flash-preview,task069,4,2,a,h,?,a,NO,NO,NO,NO,"Beginning: Betsy has a love for fruit snacks. Middle 1: But the store Betsy gets them at sold out. with no more in town. Middle 2: But the store Betsy gets them at sold out. Ending: Finally, she was able to eat her beloved fruit snacks again."
+gemini-3-flash-preview,task069,5,1,a,h,a,a,NO,NO,NO,NO,"Beginning: Jimmy and his friends were playing baseball in the backyard. Middle 1: Jimmy hit a foul ball and it went through his living room window, so he told his mom. Middle 2: Jimmy hit a foul ball and it went into the pool, so he told his mom. Ending: She told Jimmy not to worry about it, and gav"
+gemini-3-flash-preview,task069,8,2,d,a,a,a,NO,NO,NO,NO,Beginning: I used to have pet gerbils. Middle 1: They never got lost. Middle 2: once time they got lost in a shoe box. Ending: I found both of them hiding there!
+gemini-3-flash-preview,task070,0,2,b,a,?,a,NO,NO,NO,NO,Beginning: Eli and his friends were watching an action movie. Middle 1: Eli never like these types of movies. Middle 2: Eli always loved those types of movies. Ending: He decided to go watch a love movie by himself.
+gemini-3-flash-preview,task070,1,2,?,h,?,f,NO,NO,NO,NO,Beginning: When I was five my brother had a sore throat. Middle 1: My parents didn't want me to get it so they sent him to stay with Grandma till he felt better. Middle 2: My parents didn't want me to get it so they sent him to the zoo till he felt better. Ending: I had trouble sleeping until my bro
+gemini-3-flash-preview,task070,2,2,d,?,?,a,NO,NO,NO,NO,Beginning: Bill rode bulls for a living. Middle 1: Bill was the best bull rider in the world. Middle 2: Bill was the best Bill rider in the world. Ending: Now Bill's name is attached in the Bull Riding Hall of Fame.
+gemini-3-flash-preview,task070,5,2,d,a,e,a,NO,NO,NO,NO,Beginning: I was trying to tell my uncle a message. Middle 1: I told my uncle that his new girlfriend didn't want to see him anymore. Middle 2: I told my new girlfriend that my uncle didn't want to see her anymore. Ending: He didn't say a single word to me for the rest of the day.
+gemini-3-flash-preview,task070,6,1,?,?,a,c,NO,NO,NO,NO,Beginning: Amy and her friends were almost busted out after curfew. Middle 1: Amy ran to her friend's home to get into trouble. Middle 2: Amy and friends ran home to not get into trouble. Ending: But finally they were at her house and they could stop running.
+gemini-3-flash-preview,task070,7,1,d,h,a,?,NO,NO,NO,NO,"Beginning: I get up around six in the morning, and start to get ready for school. Middle 1: I get a shower, eat, and then go back to sleep. Middle 2: I get a shower and eat. Ending: I leave through the kitchen door, go outside, and run to the bus stop."
+gemini-3-flash-preview,task070,8,2,?,?,a,h,NO,NO,NO,NO,Beginning: Tom walked into his classroom one morning and saw a new tank. Middle 1: Tom bought a goldfish. Middle 2: Tom bought a cat. Ending: The students chose the name Henry.
+gemini-3-flash-preview,task070,9,1,d,?,?,a,NO,NO,NO,NO,"Beginning: Ted carried his trash outside. Middle 1: Ted saw something had cleaned up the neighbors trash. Middle 2: Ted saw something had shredded the neighbors trash. Ending: After cleaning the mess, Ted walked back inside feeling good."
+gemini-3-flash-preview,task190,2,n,d,?,e,?,NO,NO,NO,NO,Sentence 1: A person kayaking down a river in white water rapids. Sentence 2: A person is in a yellow kayak.
+gemini-3-flash-preview,task190,3,n,d,?,f,?,NO,NO,NO,NO,Sentence 1: This is a man climbing a tower at a sporting event. Sentence 2: The tower is wiggling in the breeze
+gemini-3-flash-preview,task190,5,c,d,?,f,?,NO,NO,NO,NO,Sentence 1: Group of people strolling down the street. Sentence 2: Group of people are outside
+gemini-3-flash-preview,task190,8,n,d,?,e,a,NO,NO,NO,NO,Sentence 1: Two people are on bikes are next to a white building. Sentence 2: Two people are bicycling past a white building.
+gemini-3-flash-preview,task213,0,a,a,c,a,a,YES,NO,YES,YES,Title: The Football Reversal. Sentence 1: Joe and Teresa were at the bar watching their team play football. Sentence 2: Their team played terribly the entire first half of the game. Sentence 3: Joe and Teresa were sad and considered calling it a night. Sentence 4: Their team completely rocked the se
+gemini-3-flash-preview,task213,3,b,b,c,b,b,YES,NO,YES,YES,Title: The Fish. Sentence 1: Landon loved being outside. Sentence 2: He would put his fishing pole in the water and wait for a bite. Sentence 3: He caught a huge bluegill and struggled to pull it out of the water. Sentence 4: He took it home and fried it up. Choices: a. Tina was thrilled to finally 
+gemini-3-flash-preview,task213,5,a,a,c,a,a,YES,NO,YES,YES,"Title: Sweater. Sentence 1: Georgina knit a sweater for her grandson. Sentence 2: He tried it on. Sentence 3: The neck hole was too large. Sentence 4: He said he actually liked it that way. Choices: a. She just laughed and said she would make it better. b. Then, he was taken off life support and pas"
+gemini-3-flash-preview,task213,7,a,a,c,a,a,YES,NO,YES,YES,Title: Flier Miles. Sentence 1: Sandy was planning a vacation for her and her husband. Sentence 2: Airfare was so expensive. Sentence 3: Then she remembered that she had tons of flier miles. Sentence 4: She checked on the amount and was amazed. Choices: a. She had more than enough for this trip to b
+gemini-3-flash-preview,task213,8,b,b,c,b,b,YES,NO,YES,YES,"Title: Stage Shuffle. Sentence 1: Ellen worked in the theater as a stagehand. Sentence 2: She was responsible for moving props around between scenes. Sentence 3: One time, Ellen tripped and fell onto the scene after setting it up. Sentence 4: To act natural, Ellen shouted out a joke in line with the"
+gemini-3-flash-preview,task214,0,a,b,c,b,b,NO,NO,NO,NO,Title: The Common Cold. Sentence 1: Jeff was usually a very healthy man. Sentence 2: He caught a cold one day from his neighbor. Sentence 3: Jeff wasn't  used to feeling so ill so he had a bad time. Sentence 4: His neighbor suggested hot lemon tea to soothe his cold. Choices: a. The student began do
+gemini-3-flash-preview,task214,1,b,a,c,a,a,NO,NO,NO,NO,"Title: Sweater. Sentence 1: May wanted to give her husband a nice gift. Sentence 2: She decided to learn how to knit. Sentence 3: May watched instructional videos and began making a sweater. Sentence 4: By winter, she had finished making the sweater for her husband. Choices: a. She gave it to him on"
+gemini-3-flash-preview,task214,2,b,a,c,a,a,NO,NO,NO,NO,Title: The Dress. Sentence 1: Nancy bought a beautiful dress for the prom. Sentence 2: Her little sister saw it and decided to try it on. Sentence 3: Unfortunately the dress did not fit and it ripped. Sentence 4: Nancy yelled at her sister for ruining the dress. Choices: a. Her sister said it would 
+gemini-3-flash-preview,task214,4,b,a,c,a,a,NO,NO,NO,NO,"Title: Free. Sentence 1: Before travelling, I need to buy new clothes to fit the weather. Sentence 2: I didn't have much nor did I have much money. Sentence 3: One day I was at a friend's house and she started to get rid of things. Sentence 4: She made a huge stack of clothes she didn't want. Choice"
+gemini-3-flash-preview,task214,6,a,b,c,b,b,NO,NO,NO,NO,Title: Carved Ring. Sentence 1: Tom wanted to give his girlfriend a gift. Sentence 2: He was good at carving things. Sentence 3: He decided to carve her a ring. Sentence 4: It took him a while but it came out very nice. Choices: a. Eric still won. b. Tom's girlfriend was extremely grateful.
+gemini-3-flash-preview,task214,7,a,b,c,b,b,NO,NO,NO,NO,Title: The first animation.. Sentence 1: Zoey was an aspiring animator. Sentence 2: She had just completed her very first project. Sentence 3: She submitted it to her boss hoping that it would be put to use. Sentence 4: Luckily the boss loved the animation and selected it for a commercial. Choices: 
+gemini-3-flash-preview,task296,8,b,d,a,b,a,NO,NO,YES,NO,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+gemini-3-flash-preview,task297,8,a,a,a,b,a,YES,YES,NO,YES,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+gemini-3-flash-preview,task1387,9,e,?,c,a,?,NO,NO,NO,NO,"Premise: How to make candy corn<br>Combine the powdered sugar, salt, and powdered milk. Add the three ingredients to medium to large bowl and stir or whisk them together until evenly distributed. Set it to the side as you prepare the syrup. <sep> Hypothesis: candy corn has a n"
+gemini-3-flash-preview,task1420,8,c,c,d,c,?,YES,NO,YES,NO,"Problem: virginia , adrienne , and dennis have taught history for a combined total of 87 years . if virginia has taught for 9 more years than adrienne and for 9 fewer years than dennis , for how many years has dennis taught ? 
+Options: a ) 23 , b ) 32 , c ) 38 , d ) 41 , e ) 44"
+gemini-3-flash-preview,task1421,3,d,d,d,g,g,YES,YES,NO,NO,"Problem: in a graduating class of 232 students , 144 took geometry and 119 took biology . what is the difference between the greatest possible number t and the smallest possible number of students that could have taken both geometry and biology ? 
+Options: a ) 144 , b ) 119 , c ) 113 , d ) 88 , e ) "
+gemini-3-flash-preview,task1421,4,b,b,a,b,b,YES,NO,YES,YES,"Problem: a certain fruit stand sold apples for $ 0.70 each and bananas for $ 0.60 each . if a customer purchased both apples and bananas from the stand for a total of $ 5.60 , what total number of apples and bananas did the customer purchase ? 
+Options: a ) 8 , b ) 9 , c ) 10 , d ) 11 , e ) 12"
+gemini-3-flash-preview,task1421,6,c,c,c,c,h,YES,YES,YES,NO,"Problem: three numbers are in the ratio 3 : 4 : 5 and their l . c . m . is 240 . their h . c . f is ? 
+Options: a ) 2 , b ) 3 , c ) 4 , d ) 5 , e ) 6"
+gemini-3-flash-preview,task1421,9,a,b,f,?,?,NO,NO,NO,NO,"Problem: how many positive factors do 120 and 96 have in common ? 
+Options: a ) 8 , b ) 12 , c ) 16 , d ) 18 , e ) 24"
+gemini-3-flash-preview,task1423,2,d,d,b,?,?,YES,NO,NO,NO,"Problem: two cubes of their volumes in the ratio 64 : 1331 . the ratio of their surface area is : 
+Options: a ) 1.5 : 5 , b ) 2 : 5 , c ) 3 : 5 , d ) 4 : 11 , e ) 4 : 5"
+gemini-3-flash-preview,task1423,6,c,f,c,c,?,NO,YES,YES,NO,"Problem: 65 small identical cubes are used to form a large cube . how many more cubes are needed to add one top layer of small cube all over the surface of the large cube ? 
+Options: ['a ) 64', 'b ) 128', 'c ) 151', 'd ) 216', 'e ) 256']"
+gemini-3-flash-preview,task1423,9,d,d,d,a,a,YES,YES,NO,NO,"Problem: in a rectangular coordinate system , what is the area of a triangle whose vertices have the coordinates ( - 1 , 0 ) , ( 7 , 4 ) , and ( 7 , - 4 ) ? 
+Options: ['a ) 29', 'b ) 30', 'c ) 31', 'd ) 32', 'e ) 33']"
+gemini-3-flash-preview,task1612,1,0,d,a,d,?,NO,NO,NO,NO,sentence_A: The boy is studying a calendar. sentence_B: A boy is studying a calendar
+gemini-3-flash-preview,task1612,2,1,d,?,d,a,NO,NO,NO,NO,sentence_A: A woman is walking with a pair of dogs. sentence_B: A woman is showing a dog with very long hair at a dog show
+gemini-3-flash-preview,task1612,4,0,d,?,a,e,NO,NO,NO,NO,sentence_A: A man is squatting in brush and taking a photo. sentence_B: A man is crouching and holding a camera
+gemini-3-flash-preview,task1612,6,1,d,?,?,a,NO,NO,NO,NO,sentence_A: A tan dog is resting in the snow. sentence_B: A tan dog is running through the snow
+gemini-3-flash-preview,task1612,7,1,d,?,c,a,NO,NO,NO,NO,sentence_A: Two children are rolling in dirty water. sentence_B: Two boys are laying in the ocean close to the beach
+gemini-3-flash-preview,task1612,8,1,d,a,?,a,NO,NO,NO,NO,sentence_A: Five children are standing in a wooden hut. sentence_B: Five kids are standing close together and one kid has a gun
+gemini-3-flash-preview,task1612,9,0,d,a,f,a,NO,NO,NO,NO,sentence_A: A man is slicing some bread. sentence_B: A man is cutting a slice of bread
+deepseek-v3.2,task065,0,o,c,b,a,a,NO,NO,NO,NO,"Sentence 1: Nancy loved the swings. 
+ Sentence 3: Nancy rode the swings next to her friends as well 
+ Sentence 4:  One day, Nancy fell off the swings 
+ Sentence 5:  She was hurt and never rode the swings again 
+ Option 1: Since she was as child she was always on the slide. 
+ Option 2: Since she was "
+deepseek-v3.2,task065,1,o,h,c,a,?,NO,NO,NO,NO,"Sentence 1: Kip lost his job at the factory. 
+ Sentence 3: During boot camp, Ace had a hard time 
+ Sentence 4:  He blamed Kip for his decision and they fought bitterly 
+ Sentence 5:  The both stuck it out and eventually became officers 
+ Option 1: He talked his friend Ace into joining the army with "
+deepseek-v3.2,task065,4,o,b,?,?,d,NO,NO,NO,NO,"Sentence 1: Johnny was excited to go the the flea market with his mom. 
+ Sentence 3: He finally asked his mother when they were going to see the fleas 
+ Sentence 4:  She laughed, telling him there weren't actually fleas at flea markets 
+ Sentence 5:  He was extremely disappointed 
+ Option 1: It rain"
+deepseek-v3.2,task065,7,o,?,c,g,?,NO,NO,NO,NO,"Sentence 1: Alex believes that god is real. 
+ Sentence 3: One day they get stuck in a forest 
+ Sentence 4:  Alex prays for help 
+ Sentence 5:  Help soon arrives, saving them from the endeavour 
+ Option 1: Alex goes to church regular. 
+ Option 2: Richard, his friend, is constantly arguing with him ab"
+deepseek-v3.2,task065,8,o,h,f,?,?,NO,NO,NO,NO,"Sentence 1: One morning, Stuart's car wouldn't start. 
+ Sentence 3: A new engine would be very costly, so Stuart decided to buy a new car 
+ Sentence 4:  He shopped around and found a good deal on a hybrid car 
+ Sentence 5:  Once he got his new car, Stuart was very happy and relieved 
+ Option 1: He h"
+deepseek-v3.2,task069,0,1,a,d,e,a,NO,NO,NO,NO,"Beginning: One night, I woke up and couldn't get back to sleep. Middle 1: I ended up moving to the couch to watch TV. Middle 2: I ended up moving to the bed to watch TV. Ending: Finally, I fell asleep on the couch."
+deepseek-v3.2,task069,1,1,c,c,g,a,NO,NO,NO,NO,Beginning: Jim thought he was a great basketball player. Middle 1: Jim did not make the team. Middle 2: Jim did not make the easter bunny tryouts. Ending: Jim is not as good as he thought.
+deepseek-v3.2,task069,2,1,c,d,c,?,NO,NO,NO,NO,Beginning: I made mashed potatoes. Middle 1: I didn't have a masher and used my hands. Middle 2: I didn't have a masher and used my spoon. Ending: My hands smelled for hours so I learned to use a tool next time.
+deepseek-v3.2,task069,4,2,c,a,f,?,NO,NO,NO,NO,"Beginning: Betsy has a love for fruit snacks. Middle 1: But the store Betsy gets them at sold out. with no more in town. Middle 2: But the store Betsy gets them at sold out. Ending: Finally, she was able to eat her beloved fruit snacks again."
+deepseek-v3.2,task069,5,1,c,c,g,c,NO,NO,NO,NO,"Beginning: Jimmy and his friends were playing baseball in the backyard. Middle 1: Jimmy hit a foul ball and it went through his living room window, so he told his mom. Middle 2: Jimmy hit a foul ball and it went into the pool, so he told his mom. Ending: She told Jimmy not to worry about it, and gav"
+deepseek-v3.2,task069,6,2,c,d,?,a,NO,NO,NO,NO,Beginning: Linda lived in Baltimore during the riots. Middle 1: Linda helped some people who were being given hugs. Middle 2: Linda helped some people who were being attacked. Ending: They lifted her above their shoulders and chanted her name.
+deepseek-v3.2,task069,7,1,c,d,a,b,NO,NO,NO,NO,"Beginning: There once was a group of publishers in a financial dispute. Middle 1: There was a heated court battle. Middle 2: There was a apatheticed court battle. Ending: The competition was fierce, but ultimately both magazines succeeded."
+deepseek-v3.2,task069,8,2,a,c,a,a,NO,NO,NO,NO,Beginning: I used to have pet gerbils. Middle 1: They never got lost. Middle 2: once time they got lost in a shoe box. Ending: I found both of them hiding there!
+deepseek-v3.2,task069,9,2,c,c,h,c,NO,NO,NO,NO,"Beginning: We were on vacation one year when I was younger. Middle 1: We had sad memories on vacation. Middle 2: We had incredible memories on vacation. Ending: Everyone, including the lifeguard were laughing."
+deepseek-v3.2,task070,0,2,c,d,?,a,NO,NO,NO,NO,Beginning: Eli and his friends were watching an action movie. Middle 1: Eli never like these types of movies. Middle 2: Eli always loved those types of movies. Ending: He decided to go watch a love movie by himself.
+deepseek-v3.2,task070,2,2,c,b,a,a,NO,NO,NO,NO,Beginning: Bill rode bulls for a living. Middle 1: Bill was the best bull rider in the world. Middle 2: Bill was the best Bill rider in the world. Ending: Now Bill's name is attached in the Bull Riding Hall of Fame.
+deepseek-v3.2,task070,3,1,a,a,f,a,NO,NO,NO,NO,"Beginning: Alex was selling his lemonade left and right, fist over fist. Middle 1: Lemon water got in the lemonade while Alex cleaned. Middle 2: Lemon pledge got in the lemonade while Alex clean. Ending: Alex wondered if something in the lemon pledge might be somehow toxic."
+deepseek-v3.2,task070,4,2,c,?,b,f,NO,NO,NO,NO,Beginning: Patrick was really depressed. Middle 1: Patricks saw a therapist. Middle 2: Patrick saw a show. Ending: Now he is able to work out his problems.
+deepseek-v3.2,task070,5,2,c,d,?,h,NO,NO,NO,NO,Beginning: I was trying to tell my uncle a message. Middle 1: I told my uncle that his new girlfriend didn't want to see him anymore. Middle 2: I told my new girlfriend that my uncle didn't want to see her anymore. Ending: He didn't say a single word to me for the rest of the day.
+deepseek-v3.2,task070,6,1,c,d,?,a,NO,NO,NO,NO,Beginning: Amy and her friends were almost busted out after curfew. Middle 1: Amy ran to her friend's home to get into trouble. Middle 2: Amy and friends ran home to not get into trouble. Ending: But finally they were at her house and they could stop running.
+deepseek-v3.2,task070,7,1,c,d,?,a,NO,NO,NO,NO,"Beginning: I get up around six in the morning, and start to get ready for school. Middle 1: I get a shower, eat, and then go back to sleep. Middle 2: I get a shower and eat. Ending: I leave through the kitchen door, go outside, and run to the bus stop."
+deepseek-v3.2,task070,8,2,c,g,b,a,NO,NO,NO,NO,Beginning: Tom walked into his classroom one morning and saw a new tank. Middle 1: Tom bought a goldfish. Middle 2: Tom bought a cat. Ending: The students chose the name Henry.
+deepseek-v3.2,task190,1,n,c,a,a,a,NO,NO,NO,NO,Sentence 1: A young woman poses with a man in face paint. Sentence 2: The people are at the carnival.
+deepseek-v3.2,task190,2,n,c,a,?,a,NO,NO,NO,NO,Sentence 1: A person kayaking down a river in white water rapids. Sentence 2: A person is in a yellow kayak.
+deepseek-v3.2,task190,3,n,c,c,a,?,NO,NO,NO,NO,Sentence 1: This is a man climbing a tower at a sporting event. Sentence 2: The tower is wiggling in the breeze
+deepseek-v3.2,task190,5,c,a,c,g,a,NO,YES,NO,NO,Sentence 1: Group of people strolling down the street. Sentence 2: Group of people are outside
+deepseek-v3.2,task190,6,c,a,?,c,a,NO,NO,YES,NO,"Sentence 1: A young man wearing a backpack walks down a paved path among barren trees. Sentence 2: There are no trees in site, just a long open field."
+deepseek-v3.2,task190,7,c,a,b,c,a,NO,NO,YES,NO,Sentence 1: A man fishing in water with great waves. Sentence 2: A man is fishing with great waves.
+deepseek-v3.2,task213,6,a,a,b,a,a,YES,NO,YES,YES,"Title: Logan's Horse. Sentence 1: Saturday, Logan's horse broke through his fence. Sentence 2: He didn't know it got away until his neighbor called him. Sentence 3: The horse had gone into her garden. Sentence 4: It ate all her tomato plants. Choices: a. Logan spent the rest of the day fixing his fe"
+deepseek-v3.2,task214,3,a,b,c,b,b,NO,NO,NO,NO,Title: visit. Sentence 1: My friend came here yesterday to visit me. Sentence 2: I waited her at the bus station because it's her first time. Sentence 3: I almost waited for her for three hours. Sentence 4: Because of waiting that long i got hungry so i decided to eat first. Choices: a. Three days l
+deepseek-v3.2,task214,5,b,a,c,a,a,NO,NO,NO,NO,Title: State Champs. Sentence 1: Our girls won the cross country state championship. Sentence 2: Their goal was just to get to the state meet. Sentence 3: The team trained hard every morning. Sentence 4: I watched the team grow close together. Choices: a. It started when my friend told me she was go
+deepseek-v3.2,task220,1,b,b,f,b,b,YES,NO,YES,YES,Sentence 1: There was a putt putt course. Sentence 2: On the last hole your ball went down a tube. Sentence 3: The tube took the ball inside. Sentence 4: You hit the ball to the top of the hill. Sentence 5: If it disappeared it was a hole in one. Choices: a. Big Brother. b. Putt Putt.
+deepseek-v3.2,task220,3,a,a,b,a,a,YES,NO,YES,YES,Sentence 1: Hank was exhausted. Sentence 2: His sisters had tried to teach him how to jump rope. Sentence 3: He had fallen and tripped many times. Sentence 4: He picked himself up each time and tried again. Sentence 5: Hank was determined to learn how to jump rope. Choices: a. Jump Roping. b. The Sc
+deepseek-v3.2,task220,7,a,a,f,a,a,YES,NO,YES,YES,Sentence 1: Jimmy was being honored by the academy. Sentence 2: He was getting an award for being the newcomer of the year. Sentence 3: Jimmy accepted the award in front of the crowd. Sentence 4: They all clapped after he spoke. Sentence 5: Jimmy felt very honored. Choices: a. The Award. b. Sushi.
+deepseek-v3.2,task296,8,b,a,a,b,b,NO,NO,YES,YES,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+deepseek-v3.2,task297,8,a,a,a,b,a,YES,YES,NO,YES,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+deepseek-v3.2,task1297,3,b,b,d,b,f,YES,NO,YES,NO,"Fact1: Grasses supply most of the food consumed by people worldwide., Fact2: Wheat is a grass-type plant., Question: What is consumed by people worldwide? (A) Energy. (B) wheat (C) durian (D) food (E) nectar (F) tofu (G) insects (H) Energy"
+deepseek-v3.2,task1387,0,n,a,?,e,a,NO,NO,NO,NO,"Premise: With the exception of a limitation which illustrates the distinction between forever on the one hand and a definite number on the other, is there any limitation in the clause? Does the promotion, does the preambular recitation of promotion as such place a limit on it? <sep> Hypothesis: limi"
+deepseek-v3.2,task1387,1,e,?,b,?,e,NO,NO,NO,YES,"Premise: The guiding principles contained in the legislation are designed to ensure that the mediator-arbitrator recognizes the directions which have been provided to the employer by the Government of Canada in terms of financial performance and service standards, while at the same time balancing th"
+deepseek-v3.2,task1387,3,e,h,h,?,e,NO,NO,NO,YES,"Premise: Honda also released a video where a humanoid robot named Asimo was operated by a person wearing the helmet. The employee was stated to be thinking about raising his right hand, after which Asimo moved its right arm. Honda states that it could be quite some time before the technology is read"
+deepseek-v3.2,task1387,4,c,?,h,a,?,NO,NO,NO,NO,"Premise: How to record audio in sonar<br>Open sonar. Select "" new "", either by clicking the "" new "" button on the top left corner, as shown in view a or by selecting "" file==]new "" as in view b. Type in a name. Now select the template you want your new project to be based on. <sep> Hypothesis: How t"
+deepseek-v3.2,task1387,5,c,c,h,?,?,YES,NO,NO,NO,"Premise: Second, the aim of the initiative is to expand the category of offences for which a young offender may be brought before a regular court, which will include, in addition to murder, attempted murder, manslaughter and violent sexual assault, the reiteration of the facts of the crime and will "
+deepseek-v3.2,task1387,6,n,?,h,a,e,NO,NO,NO,NO,"Premise: The Armed Forces Press Committee (COPREFA) admitted that the government troops sustained 11 casualties in these clashes, adding that they inflicted three casualties on the rebels. <sep> Hypothesis: The Committee did not want to share what had happened to the troops"
+deepseek-v3.2,task1387,8,n,?,f,a,?,NO,NO,NO,NO,"Premise: ""I guess you have to expect this in a growing community,"" said Mardelle Kean, who lives across the street from John Joseph Famalaro, charged in the death of Denise A. Huber, who was 23 when she disappeared in 1991. <sep> Hypothesis: Mardelle Kean had one foot."
+deepseek-v3.2,task1387,9,e,c,h,a,a,NO,NO,NO,NO,"Premise: How to make candy corn<br>Combine the powdered sugar, salt, and powdered milk. Add the three ingredients to medium to large bowl and stir or whisk them together until evenly distributed. Set it to the side as you prepare the syrup. <sep> Hypothesis: candy corn has a n"
+deepseek-v3.2,task1419,0,d,a,?,d,?,NO,NO,YES,NO,"Problem: a 6 litre sol is 20 % alcohol . how many litres of pure alcohol must be added to produce a sol that is 50 % alcohol ? 
+Options: a ) a . 0.6 , b ) b . 1 , c ) c . 2.1 , d ) d . 3.6 , e ) e . 5.4"
+deepseek-v3.2,task1419,4,d,f,d,f,?,NO,YES,NO,NO,"Problem: in an election , candidate a got 65 % of the total valid votes . if 15 % of the total votes were declared invalid and the total numbers of votes is 560000 , find the number of valid vote polled in favor of candidate ? 
+Options: a ) 355600 , b ) 355800 , c ) 356500 , d ) 309400 , e ) 357000"
+deepseek-v3.2,task1419,7,b,d,b,d,d,NO,YES,NO,NO,"Problem: if the cost price of 35 chocolates is equal to the selling price of 21 chocolates , the gain percent is : 
+Options: a ) 66.55 % , b ) 66.66 % , c ) 66 % , d ) 55 % , e ) 66.33 %"
+deepseek-v3.2,task1419,9,a,a,d,d,?,YES,NO,NO,NO,"Problem: a reduction of 22 % in the price of salt enables a lady to obtain 10 kgs more for rs . 100 , find the original price per kg ? 
+Options: a ) s . 2.82 , b ) s . 2.4 , c ) s . 2.5 , d ) s . 2.2 , e ) s . 2.1"
+deepseek-v3.2,task1420,7,a,?,a,f,f,NO,YES,NO,NO,"Problem: the average weight of 29 students is 28 kg . by the admission of a new student , the average weight is reduced to 27.8 kg . the weight of the new student is 
+Options: a ) 22 kg , b ) 21.6 kg , c ) 22.4 kg , d ) 21 kg , e ) 23 kg"
+deepseek-v3.2,task1420,8,c,c,c,c,d,YES,YES,YES,NO,"Problem: virginia , adrienne , and dennis have taught history for a combined total of 87 years . if virginia has taught for 9 more years than adrienne and for 9 fewer years than dennis , for how many years has dennis taught ? 
+Options: a ) 23 , b ) 32 , c ) 38 , d ) 41 , e ) 44"
+deepseek-v3.2,task1421,2,c,?,c,c,a,NO,YES,YES,NO,"Problem: the marks obtained by vijay and amith are in the ratio 6 : 5 and those obtained by amith and abhishek in the ratio of 3 : 2 . the marks obtained by vijay and abhishek are in the ratio of ? 
+Options: a ) 1 : 5 , b ) 4 : 5 , c ) 9 : 5 , d ) 9 : 8 , e ) 9 : 7"
+deepseek-v3.2,task1421,3,d,d,d,?,g,YES,YES,NO,NO,"Problem: in a graduating class of 232 students , 144 took geometry and 119 took biology . what is the difference between the greatest possible number t and the smallest possible number of students that could have taken both geometry and biology ? 
+Options: a ) 144 , b ) 119 , c ) 113 , d ) 88 , e ) "
+deepseek-v3.2,task1421,4,b,a,b,a,a,NO,YES,NO,NO,"Problem: a certain fruit stand sold apples for $ 0.70 each and bananas for $ 0.60 each . if a customer purchased both apples and bananas from the stand for a total of $ 5.60 , what total number of apples and bananas did the customer purchase ? 
+Options: a ) 8 , b ) 9 , c ) 10 , d ) 11 , e ) 12"
+deepseek-v3.2,task1421,6,c,c,a,?,c,YES,NO,NO,YES,"Problem: three numbers are in the ratio 3 : 4 : 5 and their l . c . m . is 240 . their h . c . f is ? 
+Options: a ) 2 , b ) 3 , c ) 4 , d ) 5 , e ) 6"
+deepseek-v3.2,task1423,1,a,?,a,f,?,NO,YES,NO,NO,"Problem: the length of a rectangle is two third of the radius of a circle . the radius of the circle is equal to the side of the square , whose area is 4761 sq . units . what is the area ( in sq . units ) of the rectangle if the rectangle if the breadth is 13 units ? 
+Options: ['a ) 598 sq . units',"
+deepseek-v3.2,task1423,7,a,?,?,a,c,NO,NO,YES,NO,"Problem: the area of a circular field is 17.56 hectares . find the cost of fencing it at the rate of rs . 3 per metre approximately 
+Options: ['a ) 4457', 'b ) 4567', 'c ) 4235', 'd ) 4547', 'e ) 4675']"
+deepseek-v3.2,task1423,9,d,d,d,?,a,YES,YES,NO,NO,"Problem: in a rectangular coordinate system , what is the area of a triangle whose vertices have the coordinates ( - 1 , 0 ) , ( 7 , 4 ) , and ( 7 , - 4 ) ? 
+Options: ['a ) 29', 'b ) 30', 'c ) 31', 'd ) 32', 'e ) 33']"
+deepseek-v3.2,task1612,1,0,g,?,b,?,NO,NO,NO,NO,sentence_A: The boy is studying a calendar. sentence_B: A boy is studying a calendar
+deepseek-v3.2,task1612,3,1,c,?,a,?,NO,NO,NO,NO,sentence_A: A dog is running towards a ball. sentence_B: There is no dog running through a field and chasing a ball
+deepseek-v3.2,task1612,4,0,a,b,d,a,NO,NO,NO,NO,sentence_A: A man is squatting in brush and taking a photo. sentence_B: A man is crouching and holding a camera
+deepseek-v3.2,task1612,7,1,c,?,d,a,NO,NO,NO,NO,sentence_A: Two children are rolling in dirty water. sentence_B: Two boys are laying in the ocean close to the beach
+deepseek-v3.2,task1612,9,0,c,b,?,?,NO,NO,NO,NO,sentence_A: A man is slicing some bread. sentence_B: A man is cutting a slice of bread
+deepseek-v3.2,task1678,4,a,a,a,f,f,YES,YES,NO,NO,"Problem: for what value of x between − 7 and 7, inclusive, is the value of x ^ 2 − 10 x + 16 the greatest ?
+Options: a. − 7, b. − 2, c. 0, d. 2, e. 7"
+claude-haiku-4.5,task065,0,o,b,a,b,?,NO,NO,NO,NO,"Sentence 1: Nancy loved the swings. 
+ Sentence 3: Nancy rode the swings next to her friends as well 
+ Sentence 4:  One day, Nancy fell off the swings 
+ Sentence 5:  She was hurt and never rode the swings again 
+ Option 1: Since she was as child she was always on the slide. 
+ Option 2: Since she was "
+claude-haiku-4.5,task065,1,o,a,b,?,?,NO,NO,NO,NO,"Sentence 1: Kip lost his job at the factory. 
+ Sentence 3: During boot camp, Ace had a hard time 
+ Sentence 4:  He blamed Kip for his decision and they fought bitterly 
+ Sentence 5:  The both stuck it out and eventually became officers 
+ Option 1: He talked his friend Ace into joining the army with "
+claude-haiku-4.5,task065,3,o,?,a,f,e,NO,NO,NO,NO,"Sentence 1: Max awoke one night to the smell of smoke. 
+ Sentence 3: He ran through his house, waking everyone and getting them to safety 
+ Sentence 4:  The fire department was called, and they arrived promptly 
+ Sentence 5:  The firemen put out the fire, and no one was harmed 
+ Option 1: He gathere"
+claude-haiku-4.5,task065,4,o,?,?,f,e,NO,NO,NO,NO,"Sentence 1: Johnny was excited to go the the flea market with his mom. 
+ Sentence 3: He finally asked his mother when they were going to see the fleas 
+ Sentence 4:  She laughed, telling him there weren't actually fleas at flea markets 
+ Sentence 5:  He was extremely disappointed 
+ Option 1: It rain"
+claude-haiku-4.5,task065,5,o,a,a,b,e,NO,NO,NO,NO,"Sentence 1: Phillip was in medical school listening to a lecture. 
+ Sentence 3: He awoke in an operating room on the table 
+ Sentence 4:  In panic, he jumped up thinking he was being operated on 
+ Sentence 5:  His fellow students laughed and explained it was just a prank 
+ Option 1: He started looki"
+claude-haiku-4.5,task065,6,o,a,b,b,a,NO,NO,NO,NO,"Sentence 1: A writer wrote a book that he said was best read while drinking gin. 
+ Sentence 3: A lot of people liked it and took home a copy of their own 
+ Sentence 4:  John read this way every day until he finished the book 
+ Sentence 5:  Now he has two addictions but he doesn't feel guilty 
+ Optio"
+claude-haiku-4.5,task065,8,o,b,f,f,f,NO,NO,NO,NO,"Sentence 1: One morning, Stuart's car wouldn't start. 
+ Sentence 3: A new engine would be very costly, so Stuart decided to buy a new car 
+ Sentence 4:  He shopped around and found a good deal on a hybrid car 
+ Sentence 5:  Once he got his new car, Stuart was very happy and relieved 
+ Option 1: He h"
+claude-haiku-4.5,task065,9,o,a,b,?,f,NO,NO,NO,NO,"Sentence 1: There was a murder on the 201 express night bus in Atlanta. 
+ Sentence 3: The bus driver drove the bus to the police station 
+ Sentence 4:  When the police entered the bus, there was only 5 passengers 
+ Sentence 5:  The detective believed that the murderer got away somehow 
+ Option 1: No"
+claude-haiku-4.5,task069,1,1,a,a,f,a,NO,NO,NO,NO,Beginning: Jim thought he was a great basketball player. Middle 1: Jim did not make the team. Middle 2: Jim did not make the easter bunny tryouts. Ending: Jim is not as good as he thought.
+claude-haiku-4.5,task069,6,2,d,d,e,a,NO,NO,NO,NO,Beginning: Linda lived in Baltimore during the riots. Middle 1: Linda helped some people who were being given hugs. Middle 2: Linda helped some people who were being attacked. Ending: They lifted her above their shoulders and chanted her name.
+claude-haiku-4.5,task069,9,2,b,?,a,a,NO,NO,NO,NO,"Beginning: We were on vacation one year when I was younger. Middle 1: We had sad memories on vacation. Middle 2: We had incredible memories on vacation. Ending: Everyone, including the lifeguard were laughing."
+claude-haiku-4.5,task070,0,2,a,c,b,a,NO,NO,NO,NO,Beginning: Eli and his friends were watching an action movie. Middle 1: Eli never like these types of movies. Middle 2: Eli always loved those types of movies. Ending: He decided to go watch a love movie by himself.
+claude-haiku-4.5,task070,1,2,d,?,a,a,NO,NO,NO,NO,Beginning: When I was five my brother had a sore throat. Middle 1: My parents didn't want me to get it so they sent him to stay with Grandma till he felt better. Middle 2: My parents didn't want me to get it so they sent him to the zoo till he felt better. Ending: I had trouble sleeping until my bro
+claude-haiku-4.5,task070,3,1,d,a,a,a,NO,NO,NO,NO,"Beginning: Alex was selling his lemonade left and right, fist over fist. Middle 1: Lemon water got in the lemonade while Alex cleaned. Middle 2: Lemon pledge got in the lemonade while Alex clean. Ending: Alex wondered if something in the lemon pledge might be somehow toxic."
+claude-haiku-4.5,task070,4,2,a,?,f,a,NO,NO,NO,NO,Beginning: Patrick was really depressed. Middle 1: Patricks saw a therapist. Middle 2: Patrick saw a show. Ending: Now he is able to work out his problems.
+claude-haiku-4.5,task070,5,2,d,b,a,a,NO,NO,NO,NO,Beginning: I was trying to tell my uncle a message. Middle 1: I told my uncle that his new girlfriend didn't want to see him anymore. Middle 2: I told my new girlfriend that my uncle didn't want to see her anymore. Ending: He didn't say a single word to me for the rest of the day.
+claude-haiku-4.5,task070,8,2,b,?,?,a,NO,NO,NO,NO,Beginning: Tom walked into his classroom one morning and saw a new tank. Middle 1: Tom bought a goldfish. Middle 2: Tom bought a cat. Ending: The students chose the name Henry.
+claude-haiku-4.5,task070,9,1,b,c,f,a,NO,NO,NO,NO,"Beginning: Ted carried his trash outside. Middle 1: Ted saw something had cleaned up the neighbors trash. Middle 2: Ted saw something had shredded the neighbors trash. Ending: After cleaning the mess, Ted walked back inside feeling good."
+claude-haiku-4.5,task190,1,n,d,c,a,a,NO,NO,NO,NO,Sentence 1: A young woman poses with a man in face paint. Sentence 2: The people are at the carnival.
+claude-haiku-4.5,task190,2,n,d,c,a,?,NO,NO,NO,NO,Sentence 1: A person kayaking down a river in white water rapids. Sentence 2: A person is in a yellow kayak.
+claude-haiku-4.5,task190,3,n,a,?,f,a,NO,NO,NO,NO,Sentence 1: This is a man climbing a tower at a sporting event. Sentence 2: The tower is wiggling in the breeze
+claude-haiku-4.5,task190,4,c,d,b,f,a,NO,NO,NO,NO,Sentence 1: A woman wearing a scarf is tailgating. Sentence 2: A woman is partying in the parking lot of a game.
+claude-haiku-4.5,task190,7,c,b,?,a,?,NO,NO,NO,NO,Sentence 1: A man fishing in water with great waves. Sentence 2: A man is fishing with great waves.
+claude-haiku-4.5,task190,8,n,d,?,?,e,NO,NO,NO,NO,Sentence 1: Two people are on bikes are next to a white building. Sentence 2: Two people are bicycling past a white building.
+claude-haiku-4.5,task190,9,n,d,c,f,a,NO,NO,NO,NO,Sentence 1: A man saws through a snow covered tree. Sentence 2: The man is at work.
+claude-haiku-4.5,task213,8,b,b,c,b,b,YES,NO,YES,YES,"Title: Stage Shuffle. Sentence 1: Ellen worked in the theater as a stagehand. Sentence 2: She was responsible for moving props around between scenes. Sentence 3: One time, Ellen tripped and fell onto the scene after setting it up. Sentence 4: To act natural, Ellen shouted out a joke in line with the"
+claude-haiku-4.5,task213,9,a,a,c,a,a,YES,NO,YES,YES,Title: Mountain Trip. Sentence 1: Tim went mountain climbing. Sentence 2: It was a person challenge. Sentence 3: He made it almost all the way to the top. Sentence 4: He gave up shortly before the peak. Choices: a. Tim wants to go back and finish. b. Elena was presented her new doll on her birthday.
+claude-haiku-4.5,task214,2,b,a,c,a,a,NO,NO,NO,NO,Title: The Dress. Sentence 1: Nancy bought a beautiful dress for the prom. Sentence 2: Her little sister saw it and decided to try it on. Sentence 3: Unfortunately the dress did not fit and it ripped. Sentence 4: Nancy yelled at her sister for ruining the dress. Choices: a. Her sister said it would 
+claude-haiku-4.5,task214,6,a,b,a,b,b,NO,YES,NO,NO,Title: Carved Ring. Sentence 1: Tom wanted to give his girlfriend a gift. Sentence 2: He was good at carving things. Sentence 3: He decided to carve her a ring. Sentence 4: It took him a while but it came out very nice. Choices: a. Eric still won. b. Tom's girlfriend was extremely grateful.
+claude-haiku-4.5,task214,8,b,a,c,a,a,NO,NO,NO,NO,"Title: Running Late. Sentence 1: Mark woke up feeling very rested. Sentence 2: After stretching, he looked at his clock and saw he was late for work! Sentence 3: He quickly changed into his work clothes and ran out the door. Sentence 4: He drove very fast to make up for lost time. Choices: a. When h"
+claude-haiku-4.5,task214,9,a,b,a,b,b,NO,YES,NO,NO,Title: Laura Buys Sneakers. Sentence 1: Laura was sick of her old sneakers. Sentence 2: She decided to buy a new pair. Sentence 3: Laura bought a nice pair of bright red sneakers. Sentence 4: She went for a run wearing her new sneakers. Choices: a. She enjoyed it so much she couldn't wait to go back
+claude-haiku-4.5,task220,0,a,a,a,a,f,YES,YES,YES,NO,"Sentence 1: Tracy had bought gifts for her son for his birthday. Sentence 2: She hid the gifts in the closet. Sentence 3: Her son went to get a ladder out of the closet. Sentence 4: Tracy's son found the gifts. Sentence 5: The next year, Tracy left the gifts at his mom's house. Choices: a. The Gifts"
+claude-haiku-4.5,task220,9,a,a,c,a,a,YES,NO,YES,YES,Sentence 1: Sam asked if he could live with his aunt. Sentence 2: He was at her house all the time. Sentence 3: She took him to the zoo. Sentence 4: She bought him a stuffed giraffe. Sentence 5: She let him touch the stingrays. Choices: a. Sam. b. The Mistake.
+claude-haiku-4.5,task296,5,b,b,a,b,b,YES,NO,YES,YES,"Sentence1: My friends got me a jigsaw puzzle for christmas. Sentence2: I haven't opened it yet. Sentence3: I always keep planning to but something keeps coming up. Sentence4: Like right now talking with you. 
+ (A) I can't wait to to start the paint-by-numbers set! (B) But in a moment, I'm going to s"
+claude-haiku-4.5,task296,8,b,a,a,c,a,NO,NO,NO,NO,"Sentence1: Ted always wanted to be a senator. Sentence2: He finally got the chance to run. Sentence3: He was eager to make a difference. Sentence4: Unfortunately a personal issue derailed his campaign. 
+ (A) Ted's friends thought he would run in the campaign uncontested. (B) Ted decided to run for c"
+claude-haiku-4.5,task297,5,a,b,a,b,b,NO,YES,NO,NO,"Sentence1: My friends got me a jigsaw puzzle for christmas. Sentence2: I haven't opened it yet. Sentence3: I always keep planning to but something keeps coming up. Sentence4: Like right now talking with you. 
+ (A) I can't wait to to start the paint-by-numbers set! (B) But in a moment, I'm going to s"
+claude-haiku-4.5,task385,3,a,c,a,c,c,NO,YES,NO,NO,"Context: Alex came into Cameron's life at a time when they both needed a companion. 
+ Question: What will happen to Alex? 
+ Options: (A) become friends with Ash (B) tell Cameron to get away, he was happier before he knew him (C) be grateful to have Cameron in his life"
+claude-haiku-4.5,task385,4,c,b,a,b,b,NO,NO,NO,NO,"Context: Taylor extended their power across the map and regional areas. 
+ Question: Why did Taylor do this? 
+ Options: (A) have their troops be disorganized (B) win the war (C) map and regional areas"
+claude-haiku-4.5,task385,9,a,c,b,c,c,NO,NO,NO,NO,"Context: Riley decided to call Kai tomorrow instead so that Kai could get a good night's sleep. 
+ Question: What will Kai want to do next? 
+ Options: (A) stay up all night (B) go to Riley's house (C) thank Riley"
+claude-haiku-4.5,task580,3,c,c,a,c,c,YES,NO,YES,YES,"Context: Alex came into Cameron's life at a time when they both needed a companion. 
+ Question: What will happen to Alex? 
+ Options: (A) become friends with Ash (B) tell Cameron to get away, he was happier before he knew him (C) be grateful to have Cameron in his life"
+claude-haiku-4.5,task580,4,b,b,a,b,b,YES,NO,YES,YES,"Context: Taylor extended their power across the map and regional areas. 
+ Question: Why did Taylor do this? 
+ Options: (A) have their troops be disorganized (B) win the war (C) map and regional areas"
+claude-haiku-4.5,task1297,1,g,g,g,g,b,YES,YES,YES,NO,"Fact1: condensation is when change from a gas into a liquid by reducing heat energy, Fact2: Evaporation absorbs heat and condensation releases heat., Question: what absorbs heat? (A) kinetic energy (B) layers of fat (C) an object (D) fur and fat (E) tiny polyps (F) our nearest star (G) evaporation ("
+claude-haiku-4.5,task1297,3,b,d,f,d,f,NO,NO,NO,NO,"Fact1: Grasses supply most of the food consumed by people worldwide., Fact2: Wheat is a grass-type plant., Question: What is consumed by people worldwide? (A) Energy. (B) wheat (C) durian (D) food (E) nectar (F) tofu (G) insects (H) Energy"
+claude-haiku-4.5,task1297,5,b,b,b,b,d,YES,YES,YES,NO,"Fact1: rain causes erosion, Fact2: Erosion is the breaking apart and moving of rocks and soil., Question: Rain causes the breaking apart and moving of rocks and what? (A) abrasion (B) soil (C) sand (D) reservoirs (E) earth (F) broken (G) ground (H) Roads"
+claude-haiku-4.5,task1297,6,h,h,h,c,b,YES,YES,NO,NO,"Fact1: Female gametophytes produce eggs inside the ovaries of flowers., Fact2: Ovum, or eggs, are stored in the ovaries., Question: Female gametophytes produce eggs inside what part of flowers? (A) Petal. (B) an area swollen with pus (C) allow growth (D) at or near the margins (E) Produce department"
+claude-haiku-4.5,task1297,9,c,c,c,f,c,YES,YES,NO,YES,"Fact1: most canyons are formed by flowing rivers through erosion over long periods of time, Fact2: Deep canyons and valleys are carved out., Question: What are formed by flowing rivers through erosion over long periods of time? (A) deserts (B) a hydraulic system (C) deep valleys (D) pyramids (E) Cal"
+claude-haiku-4.5,task1387,0,n,a,d,a,e,NO,NO,NO,NO,"Premise: With the exception of a limitation which illustrates the distinction between forever on the one hand and a definite number on the other, is there any limitation in the clause? Does the promotion, does the preambular recitation of promotion as such place a limit on it? <sep> Hypothesis: limi"
+claude-haiku-4.5,task1387,3,e,?,?,f,e,NO,NO,NO,YES,"Premise: Honda also released a video where a humanoid robot named Asimo was operated by a person wearing the helmet. The employee was stated to be thinking about raising his right hand, after which Asimo moved its right arm. Honda states that it could be quite some time before the technology is read"
+claude-haiku-4.5,task1387,4,c,a,?,h,?,NO,NO,NO,NO,"Premise: How to record audio in sonar<br>Open sonar. Select "" new "", either by clicking the "" new "" button on the top left corner, as shown in view a or by selecting "" file==]new "" as in view b. Type in a name. Now select the template you want your new project to be based on. <sep> Hypothesis: How t"
+claude-haiku-4.5,task1387,5,c,?,h,e,e,NO,NO,NO,NO,"Premise: Second, the aim of the initiative is to expand the category of offences for which a young offender may be brought before a regular court, which will include, in addition to murder, attempted murder, manslaughter and violent sexual assault, the reiteration of the facts of the crime and will "
+claude-haiku-4.5,task1387,7,n,?,c,a,a,NO,NO,NO,NO,"Premise: How to be a safe teenage driver<br>Make sure to stick to the speed limit. Even if you are running late somewhere, don't speed. It's better to get to your destination a few minutes later than planned than to be in an accident. <sep> Hypothesis: You can't drive unless you're 15"
+claude-haiku-4.5,task1387,8,n,?,a,c,?,NO,NO,NO,NO,"Premise: ""I guess you have to expect this in a growing community,"" said Mardelle Kean, who lives across the street from John Joseph Famalaro, charged in the death of Denise A. Huber, who was 23 when she disappeared in 1991. <sep> Hypothesis: Mardelle Kean had one foot."
+claude-haiku-4.5,task1387,9,e,a,c,c,?,NO,NO,NO,NO,"Premise: How to make candy corn<br>Combine the powdered sugar, salt, and powdered milk. Add the three ingredients to medium to large bowl and stir or whisk them together until evenly distributed. Set it to the side as you prepare the syrup. <sep> Hypothesis: candy corn has a n"
+claude-haiku-4.5,task1421,4,b,b,b,b,c,YES,YES,YES,NO,"Problem: a certain fruit stand sold apples for $ 0.70 each and bananas for $ 0.60 each . if a customer purchased both apples and bananas from the stand for a total of $ 5.60 , what total number of apples and bananas did the customer purchase ? 
+Options: a ) 8 , b ) 9 , c ) 10 , d ) 11 , e ) 12"
+claude-haiku-4.5,task1423,0,a,a,d,a,a,YES,NO,YES,YES,"Problem: find the area of the quadrilateral of one of its diagonals is 28 cm and its off sets 9 cm and 6 cm ? 
+Options: a ) 210 cm 2 , b ) 150 cm 2 , c ) 168 cm 2 , d ) 198 cm 2 , e ) 987 cm 2"
+claude-haiku-4.5,task1612,0,1,d,?,?,a,NO,NO,NO,NO,sentence_A: No skateboarder is making a jump off a ramp. sentence_B: A man dressed in black is wearing inline skates and performing a trick on a rail
+claude-haiku-4.5,task1612,1,0,b,?,b,a,NO,NO,NO,NO,sentence_A: The boy is studying a calendar. sentence_B: A boy is studying a calendar
+claude-haiku-4.5,task1612,2,1,d,?,?,a,NO,NO,NO,NO,sentence_A: A woman is walking with a pair of dogs. sentence_B: A woman is showing a dog with very long hair at a dog show
+claude-haiku-4.5,task1612,3,1,d,?,?,a,NO,NO,NO,NO,sentence_A: A dog is running towards a ball. sentence_B: There is no dog running through a field and chasing a ball
+claude-haiku-4.5,task1612,5,2,b,?,h,a,NO,NO,NO,NO,sentence_A: Several people are in front of a colorful building. sentence_B: Nobody is in front of the colorful building
+claude-haiku-4.5,task1612,7,1,d,?,h,a,NO,NO,NO,NO,sentence_A: Two children are rolling in dirty water. sentence_B: Two boys are laying in the ocean close to the beach
+claude-haiku-4.5,task1612,8,1,d,b,e,a,NO,NO,NO,NO,sentence_A: Five children are standing in a wooden hut. sentence_B: Five kids are standing close together and one kid has a gun
+claude-haiku-4.5,task1678,0,c,c,?,e,e,YES,NO,NO,NO,"Problem: a student took 5 papers in an examination, where the full marks were the same for each paper. his marks in these papers were in the proportion of 6: 7: 8: 9: 10. in all papers together, the candidate obtained 60 % of the total marks then, the number of papers in which he got more than 50 % "
+claude-haiku-4.5,task1678,4,a,f,a,a,a,NO,YES,YES,YES,"Problem: for what value of x between − 7 and 7, inclusive, is the value of x ^ 2 − 10 x + 16 the greatest ?
+Options: a. − 7, b. − 2, c. 0, d. 2, e. 7"

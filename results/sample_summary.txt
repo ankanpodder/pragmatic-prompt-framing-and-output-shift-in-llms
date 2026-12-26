@@ -1,0 +1,38 @@
+CURATED SAMPLE OUTPUTS -- DIRECTED STUDY
+=================================================================
+
+10 tasks selected to cover all key findings:
+
+  [MC_CLEAN]
+    task213 (inst 0): MC | ROCStories correct ending -- clean story, V3 gives minimal output vs V1 full reasoning
+
+  [MC_CONVERGENT]
+    task297 (inst 2): MC | StoryCloze -- high convergence task (85.7%), shows all 4 variants agreeing on same letter
+
+  [MC_DIVERGENT]
+    task070 (inst 3): MC | Abductive NLI incorrect -- most divergent task, variants pick different letters
+    task069 (inst 1): MC | Abductive NLI correct -- 2nd most divergent task, good contrast with task070
+
+  [MC_MISSING_INSTRUCTION]
+    task214 (inst 0): MC | ROCStories INCORRECT ending -- task instruction not in prompt, shows missing context problem
+
+  [MC_MATH_WRONG]
+    task1419 (inst 3): MC | MathQA -- numerical answer task, framing causes subtle wrong answer (36.14 vs 36.12 type)
+    task1420 (inst 4): MC | MathQA variant -- shows another numerical divergence case across models
+
+  [CL_BINARY]
+    task286 (inst 0): CL | Tweet offensive detection -- binary label, V1 explains reasoning V3 gives just label
+
+  [CL_HATE_SPEECH]
+    task319 (inst 2): CL | Hate speech detection -- shows V3 Declarative instability in classification context
+
+  [CL_NUANCED]
+    task607 (inst 1): CL | Stereotype detection -- nuanced task, shows how question framing shifts label choice
+
+
+Per selected instance:
+  Models: 7 (all)
+  Variants: 4 (V1/V2/V3/V4)
+  Runs: 8 per variant
+  Outputs per instance: 7 x 4 x 8 = 224
+  Total outputs in file: 10 x 224 = 2,240
